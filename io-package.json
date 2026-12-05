@@ -1,18 +1,70 @@
 {
   "common": {
-    "name": "vis-2-snapmaker-u1", "version": "0.0.3",
-    "news": { "0.0.3": { "en": "Add a widget preview image", "de": "Widget-Vorschaubild hinzugefügt" }, "0.0.2": { "en": "Fix eight-digit filament colors and projected spool rotation", "de": "Achtstellige Filamentfarben und perspektivische Spulendrehung korrigiert" } },
-    "titleLang": { "en": "Snapmaker U1 for VIS 2", "de": "Snapmaker U1 für VIS 2" },
-    "desc": { "en": "Spoolman and AFC widget for VIS 2", "de": "Spoolman- und AFC-Widget für VIS 2" },
-    "authors": ["Negalein"], "licenseInformation": { "license": "MIT", "type": "free" },
-    "platform": "Javascript/Node.js", "mode": "none", "enabled": true, "onlyWWW": true,
-    "singleton": true, "type": "visualization-widgets", "connectionType": "local", "dataSource": "push",
-    "adminUI": { "config": "none" }, "noConfig": true, "tier": 3,
-    "icon": "icon.svg", "extIcon": "https://raw.githubusercontent.com/Negalein/ioBroker.vis-2-snapmaker-u1/main/admin/icon.svg",
+    "name": "vis-2-snapmaker-u1",
+    "version": "0.0.4",
+    "news": {
+      "0.0.4": {
+        "en": "Add printer overview and camera widgets",
+        "de": "Druckerübersicht und Kamera-Widget hinzugefügt"
+      },
+      "0.0.3": {
+        "en": "Add a widget preview image",
+        "de": "Widget-Vorschaubild hinzugefügt"
+      },
+      "0.0.2": {
+        "en": "Fix eight-digit filament colors and projected spool rotation",
+        "de": "Achtstellige Filamentfarben und perspektivische Spulendrehung korrigiert"
+      }
+    },
+    "titleLang": {
+      "en": "Snapmaker U1 for VIS 2",
+      "de": "Snapmaker U1 für VIS 2"
+    },
+    "desc": {
+      "en": "Snapmaker U1 widgets for VIS 2",
+      "de": "Snapmaker-U1-Widgets für VIS 2"
+    },
+    "authors": [
+      "Negalein"
+    ],
+    "licenseInformation": {
+      "license": "MIT",
+      "type": "free"
+    },
+    "platform": "Javascript/Node.js",
+    "mode": "none",
+    "enabled": true,
+    "onlyWWW": true,
+    "singleton": true,
+    "type": "visualization-widgets",
+    "connectionType": "local",
+    "dataSource": "push",
+    "adminUI": {
+      "config": "none"
+    },
+    "noConfig": true,
+    "tier": 3,
+    "icon": "icon.svg",
+    "extIcon": "https://raw.githubusercontent.com/Negalein/ioBroker.vis-2-snapmaker-u1/main/admin/icon.svg",
     "readme": "https://github.com/Negalein/ioBroker.vis-2-snapmaker-u1/blob/main/README.md",
-    "dependencies": [{ "js-controller": ">=7.2.5" }, { "vis-2": ">=2.20.13" }],
-    "restartAdapters": ["vis-2"], "webComponents": ["webcomponents/spools.json"]
+    "dependencies": [
+      {
+        "js-controller": ">=7.2.5"
+      },
+      {
+        "vis-2": ">=2.20.13"
+      }
+    ],
+    "restartAdapters": [
+      "vis-2"
+    ],
+    "webComponents": [
+      "webcomponents/spools.json",
+      "webcomponents/overview.json",
+      "webcomponents/media.json"
+    ]
   },
-  "native": {}, "instanceObjects": []
+  "native": {},
+  "instanceObjects": []
 }
 

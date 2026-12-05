@@ -1,8 +1,8 @@
-# Snapmaker U1 Spoolman / AFC für VIS 2
+# Snapmaker-U1-Widgets für VIS 2
 
 [English](README.md)
 
-Vorabversion 0.0.3 für einen Testserver. Die Farb- und Animationskorrekturen in 0.0.2 wurden vom Nutzer bestätigt; das Vorschaubild in 0.0.3 muss noch in VIS 2 geprüft werden. Keine npm-Veröffentlichung.
+Vorabversion 0.0.4 ergänzt eine Druckerübersicht und ein Widget für Druckvorschau und zwei Kameras. Beide müssen noch praktisch auf dem Testserver geprüft werden. Der Nutzer hat bestätigt, dass das Spoolman-Widget wie gewünscht funktioniert. Keine npm-Veröffentlichung.
 
 ## Voraussetzungen
 
@@ -15,6 +15,12 @@ Im ioBroker Admin im Expertenmodus unter Adapter „Installieren aus eigener URL
 Das Widget zeigt bei nicht verfügbarer Verbindung einen Hinweis auf möglicherweise veraltete Werte. Bei fehlender Nennkapazität wird kein Füllstand erfunden. Schwellen: unter 300 g gelb, unter 100 g rot. Die optionale Rotation zeigt Druckstatus und gewählte AFC-Lane an, sie misst keinen tatsächlichen Filamentvorschub. Die Lane-Zuordnung ist am echten Drucker noch zu bestätigen. Radius und 3D-Ansicht sind Näherungen mit einheitlicher Spulengeometrie.
 
 Filamentfarben werden als sechsstelliger RGB- oder achtstelliger RGBA-Hexcode mit oder ohne `#` akzeptiert. Das Widget zeigt den RGB-Anteil deckend und passend zur AFC-Farbe; die Transparenz des Filaments wird nicht dargestellt.
+
+## Druckerübersicht und Kameras
+
+Die Übersicht zeigt Druckauftrag, Fortschritt (der Adapter liefert bereits Prozentwerte), Layer, Z-Position, vier Extrudertemperaturen, Bett- und Kammertemperatur, geschätzte Restzeit und Verbindungsstatus. Optional kann der vollständige Datenpunkt eines Akkus eingetragen werden. Fehlende Schätzungen werden als unbekannt angezeigt. Das Widget ist schreibgeschützt.
+
+Das Medien-Widget zeigt die native Druckvorschau und bis zu zwei Kamerastreams. Snapmaker-Instanz wählen und den vollständigen Stream-Datenpunkt jeder Kamera eintragen, beispielsweise `snapmaker-u1.0.cameras.<kamera-id>.streamUrl`. Für jede Kamera **WebRTC / HTML** oder **MJPEG** auswählen. Nicht benötigte Kamerafelder leer lassen. Vollbild hängt vom Browser ab. Kamera- und Vorschauladressen müssen vom Anzeigegerät erreichbar sein; HTTPS-Mixed-Content oder iframe-Regeln des Streamservers können die Anzeige verhindern. Die Kompatibilität der Kameradienste und echte Streams müssen getestet werden. Die automatische Auflösungsumschaltung ist noch nicht implementiert.
 
 ## Darstellung
 
