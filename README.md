@@ -2,7 +2,7 @@
 
 [Deutsch](README-de.md)
 
-Pre-release version 0.0.2 for a test server. Version 0.0.1 was exercised on a test server; the color and animation fixes in 0.0.2 still need verification there. It has not been published to npm.
+Pre-release version 0.0.3 for a test server. The color and animation fixes in 0.0.2 have been confirmed by the user; the preview image in 0.0.3 still needs verification in VIS 2. It has not been published to npm.
 
 ## Requirements
 

@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-Vorabversion 0.0.2 für einen Testserver. Version 0.0.1 wurde auf einem Testserver erprobt; die Farb- und Animationskorrekturen in 0.0.2 müssen dort noch geprüft werden. Keine npm-Veröffentlichung.
+Vorabversion 0.0.3 für einen Testserver. Die Farb- und Animationskorrekturen in 0.0.2 wurden vom Nutzer bestätigt; das Vorschaubild in 0.0.3 muss noch in VIS 2 geprüft werden. Keine npm-Veröffentlichung.
 
 ## Voraussetzungen
 

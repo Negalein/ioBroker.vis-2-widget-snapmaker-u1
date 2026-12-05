@@ -1,7 +1,7 @@
 {
   "common": {
-    "name": "vis-2-snapmaker-u1", "version": "0.0.2",
-    "news": { "0.0.2": { "en": "Fix eight-digit filament colors and projected spool rotation", "de": "Achtstellige Filamentfarben und perspektivische Spulendrehung korrigiert" } },
+    "name": "vis-2-snapmaker-u1", "version": "0.0.3",
+    "news": { "0.0.3": { "en": "Add a widget preview image", "de": "Widget-Vorschaubild hinzugefügt" }, "0.0.2": { "en": "Fix eight-digit filament colors and projected spool rotation", "de": "Achtstellige Filamentfarben und perspektivische Spulendrehung korrigiert" } },
     "titleLang": { "en": "Snapmaker U1 for VIS 2", "de": "Snapmaker U1 für VIS 2" },
     "desc": { "en": "Spoolman and AFC widget for VIS 2", "de": "Spoolman- und AFC-Widget für VIS 2" },
     "authors": ["Negalein"], "licenseInformation": { "license": "MIT", "type": "free" },
