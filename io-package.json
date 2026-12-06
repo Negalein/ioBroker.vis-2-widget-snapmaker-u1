@@ -1,8 +1,12 @@
 {
   "common": {
     "name": "vis-2-widget-snapmaker-u1",
-    "version": "0.0.7",
+    "version": "0.0.8",
     "news": {
+      "0.0.8": {
+        "en": "Test compatibility with VIS 2.20.8.",
+        "de": "Kompatibilität mit VIS 2.20.8 prüfen."
+      },
       "0.0.7": {
         "en": "Prepare a verified public release.",
         "de": "Verifizierte öffentliche Veröffentlichung vorbereiten.",
@@ -83,7 +87,7 @@
         "js-controller": ">=7.2.5"
       },
       {
-        "vis-2": ">=2.20.13"
+        "vis-2": ">=2.20.8"
       }
     ],
     "restartAdapters": [
@@ -104,3 +108,4 @@
   "native": {},
   "instanceObjects": []
 }
+

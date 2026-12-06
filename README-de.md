@@ -2,13 +2,13 @@
 
 [English](README.md)
 
-Beta 0.0.7 für VIS 2. Druckerübersicht, Kameras und Spoolman sind enthalten; Kamerastreams und Einstellungen bitte auf dem eigenen Testsystem prüfen.
+Entwicklungsversion 0.0.8 für VIS 2. Kamerastreams und Einstellungen vor der Veröffentlichung auf dem eigenen Testsystem prüfen.
 
 [Snapmaker U1 – Herstellerinformationen](https://www.snapmaker.com/en/snapmaker-u1)
 
 ## Voraussetzungen
 
-VIS 2.20.13, js-controller 7.2.5 und Snapmaker-U1-Adapter 0.0.14; Spoolman muss im Hauptadapter eingerichtet sein. Das Widget liest nur native Zustände und schreibt keine Daten. Ein Browser mit ES-Modulen und Web Components ist erforderlich.
+VIS 2.20.8 oder neuer, js-controller 7.2.5 und Snapmaker-U1-Adapter 0.0.14; Spoolman muss im Hauptadapter eingerichtet sein. Das Widget liest nur native Zustände und schreibt keine Daten. Ein Browser mit ES-Modulen und Web Components ist erforderlich. Die abschließende Prüfung mit VIS 2.20.8 steht noch aus.
 
 ## Testinstallation
 
@@ -40,6 +40,10 @@ Das bisherige Testpaket hieß `iobroker.vis-2-snapmaker-u1`; dieses Paket heißt
 
 ## Änderungen
 
+### 0.0.8 (Entwicklung)
+
+- Tests mit VIS 2.20.8 vorbereiten.
+
 ### 0.0.7
 
 - Verifizierte öffentliche Veröffentlichung vorbereiten.
@@ -51,3 +55,4 @@ Das bisherige Testpaket hieß `iobroker.vis-2-snapmaker-u1`; dieses Paket heißt
 ## Lizenz
 
 MIT; siehe [LICENSE](LICENSE).
+

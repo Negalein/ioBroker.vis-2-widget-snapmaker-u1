@@ -2,13 +2,13 @@
 
 [Deutsch](README-de.md)
 
-Beta 0.0.7 for VIS 2. Printer overview, cameras and Spoolman are included; verify camera streams and settings on your own test system.
+Development candidate 0.0.8 for VIS 2. Verify camera streams and settings on your own test system before release.
 
 [Snapmaker U1 product information](https://www.snapmaker.com/en/snapmaker-u1)
 
 ## Requirements
 
-VIS 2.20.13, js-controller 7.2.5 and Snapmaker U1 adapter 0.0.14; Spoolman must be configured in the main adapter. The widget reads native states and does not write data. A browser with ES modules and Web Components is required.
+VIS 2.20.8 or newer, js-controller 7.2.5 and Snapmaker U1 adapter 0.0.14; Spoolman must be configured in the main adapter. The widget reads native states and does not write data. A browser with ES modules and Web Components is required. Final verification on VIS 2.20.8 is pending.
 
 ## Test installation
 
@@ -40,6 +40,10 @@ Run `npm ci` and `npm test` in this repository. This package is independent and 
 
 ## Changelog
 
+### 0.0.8 (development)
+
+- Prepare testing with VIS 2.20.8.
+
 ### 0.0.7
 
 - Prepare a verified public release.
@@ -51,3 +55,4 @@ Run `npm ci` and `npm test` in this repository. This package is independent and 
 ## License
 
 Copyright (c) 2026 Negalein <negalein@gmail.com>. MIT; see [LICENSE](LICENSE).
+
