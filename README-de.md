@@ -2,13 +2,13 @@
 
 [English](README.md)
 
-Entwicklungsversion 0.0.8 für VIS 2. Kamerastreams und Einstellungen vor der Veröffentlichung auf dem eigenen Testsystem prüfen.
+Beta 0.0.8 für VIS 2 mit Druckerübersicht, Kameras und Spoolman.
 
 [Snapmaker U1 – Herstellerinformationen](https://www.snapmaker.com/en/snapmaker-u1)
 
 ## Voraussetzungen
 
-VIS 2.20.8 oder neuer, js-controller 7.2.5 und Snapmaker-U1-Adapter 0.0.14; Spoolman muss im Hauptadapter eingerichtet sein. Das Widget liest nur native Zustände und schreibt keine Daten. Ein Browser mit ES-Modulen und Web Components ist erforderlich. Die abschließende Prüfung mit VIS 2.20.8 steht noch aus.
+VIS 2.20.8 oder neuer, js-controller 7.2.5 und Snapmaker-U1-Adapter 0.0.14; Spoolman muss im Hauptadapter eingerichtet sein. Das Widget liest nur native Zustände und schreibt keine Daten. Ein Browser mit ES-Modulen und Web Components ist erforderlich. Version 0.0.8 wurde mit VIS 2.20.8 auf einem ioBroker-Testsystem geprüft.
 
 ## Testinstallation
 
@@ -28,7 +28,7 @@ Kamera-Stream-Datenpunkte können aus beliebigen Adaptern stammen; der gewählte
 
 ## Darstellung
 
-Jedes Widget besitzt eigene Einstellungen: automatisches, helles oder dunkles Grunddesign; Farben für Panel, Karten, Text, Nebentext, Warnung und Alarm; Schriftauswahl oder eigene Schriftart, Schriftgröße, Schriftstärke, Kursiv und Unterstreichung. Leere Farbfelder verwenden das Grunddesign. Eine eigene Schriftart hat Vorrang vor der Auswahl; die Schrift muss auf dem Anzeigegerät installiert oder anderweitig verfügbar sein. Die Filamentfarben stammen weiterhin aus Spoolman. Bei eigenen Farben auf ausreichenden Kontrast achten. Die Editor-Einstellungen müssen noch in VIS 2.20.13 praktisch geprüft werden.
+Jedes Widget besitzt eigene Einstellungen: automatisches, helles oder dunkles Grunddesign; Farben für Panel, Karten, Text, Nebentext, Warnung und Alarm; Schriftauswahl oder eigene Schriftart, Schriftgröße, Schriftstärke, Kursiv und Unterstreichung. Leere Farbfelder verwenden das Grunddesign. Eine eigene Schriftart hat Vorrang vor der Auswahl; die Schrift muss auf dem Anzeigegerät installiert oder anderweitig verfügbar sein. Die Filamentfarben stammen weiterhin aus Spoolman. Bei eigenen Farben auf ausreichenden Kontrast achten.
 
 ## Migration vom Testadapter
 
@@ -40,9 +40,9 @@ Das bisherige Testpaket hieß `iobroker.vis-2-snapmaker-u1`; dieses Paket heißt
 
 ## Änderungen
 
-### 0.0.8 (Entwicklung)
+### 0.0.8
 
-- Tests mit VIS 2.20.8 vorbereiten.
+- VIS 2.20.8 und neuer unterstützen.
 
 ### 0.0.7
 

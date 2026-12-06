@@ -2,13 +2,13 @@
 
 [Deutsch](README-de.md)
 
-Development candidate 0.0.8 for VIS 2. Verify camera streams and settings on your own test system before release.
+Beta 0.0.8 for VIS 2. Printer overview, cameras and Spoolman are included.
 
 [Snapmaker U1 product information](https://www.snapmaker.com/en/snapmaker-u1)
 
 ## Requirements
 
-VIS 2.20.8 or newer, js-controller 7.2.5 and Snapmaker U1 adapter 0.0.14; Spoolman must be configured in the main adapter. The widget reads native states and does not write data. A browser with ES modules and Web Components is required. Final verification on VIS 2.20.8 is pending.
+VIS 2.20.8 or newer, js-controller 7.2.5 and Snapmaker U1 adapter 0.0.14; Spoolman must be configured in the main adapter. The widget reads native states and does not write data. A browser with ES modules and Web Components is required. Version 0.0.8 was tested with VIS 2.20.8 on an ioBroker test system.
 
 ## Test installation
 
@@ -28,7 +28,7 @@ Camera stream states may come from any adapter; the selected state must contain 
 
 ## Appearance
 
-Each widget has its own appearance settings: automatic, light or dark base theme; panel, card, text, secondary text, warning and alarm colors; font selection or a custom font family, size, weight, italic and underline. Empty color fields use the base theme. A custom font family overrides the selection; the font must be installed or otherwise available on the display device. Filament colors continue to come from Spoolman. Check contrast when choosing custom colors. These editor settings still require testing in VIS 2.20.13.
+Each widget has its own appearance settings: automatic, light or dark base theme; panel, card, text, secondary text, warning and alarm colors; font selection or a custom font family, size, weight, italic and underline. Empty color fields use the base theme. A custom font family overrides the selection; the font must be installed or otherwise available on the display device. Filament colors continue to come from Spoolman. Check contrast when choosing custom colors.
 
 ## Migration from the test adapter
 
@@ -40,9 +40,9 @@ Run `npm ci` and `npm test` in this repository. This package is independent and 
 
 ## Changelog
 
-### 0.0.8 (development)
+### 0.0.8
 
-- Prepare testing with VIS 2.20.8.
+- Support VIS 2.20.8 and newer.
 
 ### 0.0.7
 

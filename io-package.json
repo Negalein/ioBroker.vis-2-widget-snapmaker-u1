@@ -4,8 +4,8 @@
     "version": "0.0.8",
     "news": {
       "0.0.8": {
-        "en": "Test compatibility with VIS 2.20.8.",
-        "de": "Kompatibilität mit VIS 2.20.8 prüfen."
+        "en": "Support VIS 2.20.8 and newer.",
+        "de": "VIS 2.20.8 und neuer unterstützen."
       },
       "0.0.7": {
         "en": "Prepare a verified public release.",
