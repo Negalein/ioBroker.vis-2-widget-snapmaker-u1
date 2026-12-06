@@ -2,7 +2,9 @@
 
 [English](README.md)
 
-Vorabversion 0.0.5 ergänzt die Datenpunktauswahl für Kamerastreams und den optionalen Akku. Die Auswahl und die Streams müssen auf dem Testserver geprüft werden. Keine npm-Veröffentlichung.
+Beta 0.0.6 für VIS 2. Druckerübersicht, Kameras und Spoolman sind enthalten; Kamerastreams und Einstellungen bitte auf dem eigenen Testsystem prüfen.
+
+[Snapmaker U1 – Herstellerinformationen](https://www.snapmaker.com/en/snapmaker-u1)
 
 ## Voraussetzungen
 
@@ -10,7 +12,7 @@ VIS 2.20.13, js-controller 7.2.5 und Snapmaker-U1-Adapter 0.0.14; Spoolman muss 
 
 ## Testinstallation
 
-Im ioBroker Admin im Expertenmodus unter Adapter „Installieren aus eigener URL“ öffnen und die GitHub-Adresse dieses Repositories auswählen. Eine Instanz dieses Widget-Adapters anlegen, falls sie nicht automatisch angelegt wird; VIS 2 neu starten. Im VIS-2-Editor das Widget im Adapter-Set hinzufügen und die Snapmaker-U1-Instanz wählen. Auf einer Testansicht zunächst mit mehreren Widget-Instanzen, Ansichtswechsel und Neustart prüfen.
+Sobald der Adapter im ioBroker-Latest-Repository verfügbar ist, kann er über den ioBroker Admin installiert werden. Eine Instanz dieses Widget-Adapters anlegen, falls sie nicht automatisch angelegt wird; VIS 2 neu starten. Im VIS-2-Editor das Widget im Adapter-Set hinzufügen und die Snapmaker-U1-Instanz wählen. Auf einer Testansicht zunächst mit mehreren Widget-Instanzen, Ansichtswechsel und Neustart prüfen.
 
 Das Widget zeigt bei nicht verfügbarer Verbindung einen Hinweis auf möglicherweise veraltete Werte. Bei fehlender Nennkapazität wird kein Füllstand erfunden. Schwellen: unter 300 g gelb, unter 100 g rot. Die optionale Rotation zeigt Druckstatus und gewählte AFC-Lane an, sie misst keinen tatsächlichen Filamentvorschub. Die Lane-Zuordnung ist am echten Drucker noch zu bestätigen. Radius und 3D-Ansicht sind Näherungen mit einheitlicher Spulengeometrie.
 
@@ -28,7 +30,21 @@ Kamera-Stream-Datenpunkte können aus beliebigen Adaptern stammen; der gewählte
 
 Jedes Widget besitzt eigene Einstellungen: automatisches, helles oder dunkles Grunddesign; Farben für Panel, Karten, Text, Nebentext, Warnung und Alarm; Schriftauswahl oder eigene Schriftart, Schriftgröße, Schriftstärke, Kursiv und Unterstreichung. Leere Farbfelder verwenden das Grunddesign. Eine eigene Schriftart hat Vorrang vor der Auswahl; die Schrift muss auf dem Anzeigegerät installiert oder anderweitig verfügbar sein. Die Filamentfarben stammen weiterhin aus Spoolman. Bei eigenen Farben auf ausreichenden Kontrast achten. Die Editor-Einstellungen müssen noch in VIS 2.20.13 praktisch geprüft werden.
 
+## Migration vom Testadapter
+
+Das bisherige Testpaket hieß `iobroker.vis-2-snapmaker-u1`; dieses Paket heißt `iobroker.vis-2-widget-snapmaker-u1`. Vor der Migration das VIS-Projekt exportieren, das neue Paket installieren und den alten Testadapter erst nach Prüfung der Widgets entfernen. Die Komponenten-Tags bleiben gleich; bestehende Ansichten und Einstellungen müssen nach der Migration geprüft werden.
+
 ## Entwicklung
 
 `npm ci` und `npm test` im Repository. Das Paket ist eigenständig; die VIS-1-Version ist nicht erforderlich. Quellcode MIT, siehe LICENSE.
+
+## Änderungen
+
+### 0.0.6
+
+- Erste öffentliche Beta mit Druckerübersicht, Kamera- und Spoolman-Widgets vorbereitet.
+
+## Lizenz
+
+MIT; siehe [LICENSE](LICENSE).
 

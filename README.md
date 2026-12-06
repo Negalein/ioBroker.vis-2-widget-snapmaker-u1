@@ -2,7 +2,9 @@
 
 [Deutsch](README-de.md)
 
-Pre-release 0.0.5 provides object selection for camera streams and the optional battery state. Verify these selectors and streams on the test server. No npm release has been made.
+Beta 0.0.6 for VIS 2. Printer overview, cameras and Spoolman are included; verify camera streams and settings on your own test system.
+
+[Snapmaker U1 product information](https://www.snapmaker.com/en/snapmaker-u1)
 
 ## Requirements
 
@@ -10,7 +12,7 @@ VIS 2.20.13, js-controller 7.2.5 and Snapmaker U1 adapter 0.0.14; Spoolman must 
 
 ## Test installation
 
-In ioBroker Admin, enable expert mode, open **Adapters → Install from custom URL**, and select this repository's GitHub address. Create an instance of this widget adapter if one is not created automatically, then restart VIS 2. In the VIS 2 editor, add the widget from the adapter's set and select the Snapmaker U1 instance. Start with a test view and check multiple widget instances, view changes and restarts.
+When the adapter is available in the ioBroker latest repository, install it through ioBroker Admin. Create an instance of this widget adapter if one is not created automatically, then restart VIS 2. In the VIS 2 editor, add the widget from the adapter's set and select the Snapmaker U1 instance. Start with a test view and check multiple widget instances, view changes and restarts.
 
 The widget warns that displayed values may be stale when the connection is unavailable. If nominal capacity is missing, it does not invent a fill level. The warning thresholds are below 300 g (yellow) and below 100 g (red). Optional rotation indicates a print in progress and the selected AFC lane; it does not measure actual filament movement. Lane selection still needs confirmation on the printer. The radius and 3D view are approximations using uniform spool geometry.
 
@@ -28,7 +30,21 @@ Camera stream states may come from any adapter; the selected state must contain 
 
 Each widget has its own appearance settings: automatic, light or dark base theme; panel, card, text, secondary text, warning and alarm colors; font selection or a custom font family, size, weight, italic and underline. Empty color fields use the base theme. A custom font family overrides the selection; the font must be installed or otherwise available on the display device. Filament colors continue to come from Spoolman. Check contrast when choosing custom colors. These editor settings still require testing in VIS 2.20.13.
 
+## Migration from the test adapter
+
+The previous test package was `iobroker.vis-2-snapmaker-u1`; this package is `iobroker.vis-2-widget-snapmaker-u1`. Export your VIS project before migration, install the new package, and remove the old test adapter only after verifying the widgets. The component tags are unchanged, but existing views and settings must be tested after migration.
+
 ## Development
 
 Run `npm ci` and `npm test` in this repository. This package is independent and does not require the VIS 1 version. The source code is MIT licensed; see [LICENSE](LICENSE).
+
+## Changelog
+
+### 0.0.6
+
+- Prepare the first public beta with printer overview, camera and Spoolman widgets.
+
+## License
+
+Copyright (c) 2026 Negalein. MIT; see [LICENSE](LICENSE).
 

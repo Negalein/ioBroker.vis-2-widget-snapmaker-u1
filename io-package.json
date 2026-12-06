@@ -1,35 +1,50 @@
 {
   "common": {
-    "name": "vis-2-snapmaker-u1",
-    "version": "0.0.5",
+    "name": "vis-2-widget-snapmaker-u1",
+    "version": "0.0.6",
     "news": {
-      "0.0.5": {
-        "en": "Add object selection for camera streams and battery",
-        "de": "Datenpunktauswahl für Kamerastreams und Akku ergänzt"
-      },
-      "0.0.4": {
-        "en": "Add printer overview and camera widgets",
-        "de": "Druckerübersicht und Kamera-Widget hinzugefügt"
-      },
-      "0.0.3": {
-        "en": "Add a widget preview image",
-        "de": "Widget-Vorschaubild hinzugefügt"
-      },
-      "0.0.2": {
-        "en": "Fix eight-digit filament colors and projected spool rotation",
-        "de": "Achtstellige Filamentfarben und perspektivische Spulendrehung korrigiert"
+      "0.0.6": {
+        "en": "Beta with printer overview, cameras and Spoolman.",
+        "de": "Beta mit Druckerübersicht, Kameras und Spoolman.",
+        "ru": "Бета-версия: обзор принтера, камеры и Spoolman.",
+        "pt": "Beta com visão da impressora, câmeras e Spoolman.",
+        "nl": "Bèta met printeroverzicht, camera’s en Spoolman.",
+        "fr": "Bêta avec aperçu de l’imprimante, caméras et Spoolman.",
+        "it": "Beta con panoramica della stampante, telecamere e Spoolman.",
+        "es": "Beta con resumen de impresora, cámaras y Spoolman.",
+        "pl": "Beta z podglądem drukarki, kamerami i Spoolman.",
+        "uk": "Бета: огляд принтера, камери та Spoolman.",
+        "zh-cn": "测试版：打印机概览、摄像头和 Spoolman。"
       }
     },
     "titleLang": {
-      "en": "Snapmaker U1 for VIS 2",
-      "de": "Snapmaker U1 für VIS 2"
+      "en": "Snapmaker U1 Widgets · VIS 2",
+      "de": "Snapmaker-U1-Widgets · VIS 2",
+      "ru": "Виджеты Snapmaker U1 · VIS 2",
+      "pt": "Widgets Snapmaker U1 · VIS 2",
+      "nl": "Snapmaker U1-widgets · VIS 2",
+      "fr": "Widgets Snapmaker U1 · VIS 2",
+      "it": "Widget Snapmaker U1 · VIS 2",
+      "es": "Widgets de Snapmaker U1 · VIS 2",
+      "pl": "Widżety Snapmaker U1 · VIS 2",
+      "uk": "Віджети Snapmaker U1 · VIS 2",
+      "zh-cn": "Snapmaker U1 组件 · VIS 2"
     },
     "desc": {
-      "en": "Snapmaker U1 widgets for VIS 2",
-      "de": "Snapmaker-U1-Widgets für VIS 2"
+      "en": "Snapmaker U1 Widgets · VIS 2",
+      "de": "Snapmaker-U1-Widgets · VIS 2",
+      "ru": "Виджеты Snapmaker U1 · VIS 2",
+      "pt": "Widgets Snapmaker U1 · VIS 2",
+      "nl": "Snapmaker U1-widgets · VIS 2",
+      "fr": "Widgets Snapmaker U1 · VIS 2",
+      "it": "Widget Snapmaker U1 · VIS 2",
+      "es": "Widgets de Snapmaker U1 · VIS 2",
+      "pl": "Widżety Snapmaker U1 · VIS 2",
+      "uk": "Віджети Snapmaker U1 · VIS 2",
+      "zh-cn": "Snapmaker U1 组件 · VIS 2"
     },
     "authors": [
-      "Negalein"
+      "Negalein <negalein@gmail.com>"
     ],
     "licenseInformation": {
       "license": "MIT",
@@ -46,11 +61,10 @@
     "adminUI": {
       "config": "none"
     },
-    "noConfig": true,
     "tier": 3,
     "icon": "icon.svg",
-    "extIcon": "https://raw.githubusercontent.com/Negalein/ioBroker.vis-2-snapmaker-u1/main/admin/icon.svg",
-    "readme": "https://github.com/Negalein/ioBroker.vis-2-snapmaker-u1/blob/main/README.md",
+    "extIcon": "https://raw.githubusercontent.com/Negalein/ioBroker.vis-2-widget-snapmaker-u1/main/admin/icon.svg",
+    "readme": "https://github.com/Negalein/ioBroker.vis-2-widget-snapmaker-u1/blob/main/README.md",
     "dependencies": [
       {
         "js-controller": ">=7.2.5"
@@ -66,6 +80,12 @@
       "webcomponents/spools.json",
       "webcomponents/overview.json",
       "webcomponents/media.json"
+    ],
+    "keywords": [
+      "visualization",
+      "snapmaker",
+      "widgets",
+      "spoolman"
     ]
   },
   "native": {},
