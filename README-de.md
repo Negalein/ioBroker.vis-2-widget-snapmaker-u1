@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-Beta 0.0.6 für VIS 2. Druckerübersicht, Kameras und Spoolman sind enthalten; Kamerastreams und Einstellungen bitte auf dem eigenen Testsystem prüfen.
+Beta 0.0.7 für VIS 2. Druckerübersicht, Kameras und Spoolman sind enthalten; Kamerastreams und Einstellungen bitte auf dem eigenen Testsystem prüfen.
 
 [Snapmaker U1 – Herstellerinformationen](https://www.snapmaker.com/en/snapmaker-u1)
 
@@ -40,6 +40,10 @@ Das bisherige Testpaket hieß `iobroker.vis-2-snapmaker-u1`; dieses Paket heißt
 
 ## Änderungen
 
+### 0.0.7
+
+- Verifizierte öffentliche Veröffentlichung vorbereiten.
+
 ### 0.0.6
 
 - Erste öffentliche Beta mit Druckerübersicht, Kamera- und Spoolman-Widgets vorbereitet.
@@ -47,4 +51,3 @@ Das bisherige Testpaket hieß `iobroker.vis-2-snapmaker-u1`; dieses Paket heißt
 ## Lizenz
 
 MIT; siehe [LICENSE](LICENSE).
-
