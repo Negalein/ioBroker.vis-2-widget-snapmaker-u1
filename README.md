@@ -32,7 +32,7 @@ Each widget has its own appearance settings: automatic, light or dark base theme
 
 ## Migration from the test adapter
 
-The previous test package was `iobroker.vis-2-snapmaker-u1`; this package is `iobroker.vis-2-widget-snapmaker-u1`. Export your VIS project before migration, install the new package, and remove the old test adapter only after verifying the widgets. The component tags are unchanged, but existing views and settings must be tested after migration.
+The previous test package was `iobroker.vis-2-snapmaker-u1`; this package is `iobroker.vis-2-widget-snapmaker-u1`. Export all affected VIS projects before migration. Install the new package, then remove the old test adapter and reload the VIS editor. Both packages register the same component tags, so while both are installed VIS may load only the old widgets. After removing the old adapter, check existing views, settings and live data. The component tags remain unchanged; keep the project backups until verification is complete.
 
 ## Development
 
