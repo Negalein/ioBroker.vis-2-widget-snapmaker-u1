@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-Beta 0.0.8 für VIS 2 mit Druckerübersicht, Kameras und Spoolman.
+Beta 0.0.9 für VIS 2 mit Druckerübersicht, Kameras und Spoolman.
 
 [Snapmaker U1 – Herstellerinformationen](https://www.snapmaker.com/en/snapmaker-u1)
 
@@ -40,6 +40,10 @@ Das bisherige Testpaket hieß `iobroker.vis-2-snapmaker-u1`; dieses Paket heißt
 
 ## Änderungen
 
+### 0.0.9
+
+- Übersetzungen der Versionshinweise vervollständigt.
+
 ### 0.0.8
 
 - VIS 2.20.8 und neuer unterstützen.
@@ -55,4 +59,3 @@ Das bisherige Testpaket hieß `iobroker.vis-2-snapmaker-u1`; dieses Paket heißt
 ## Lizenz
 
 MIT; siehe [LICENSE](LICENSE).
-
