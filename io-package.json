@@ -5,7 +5,16 @@
     "news": {
       "0.0.8": {
         "en": "Support VIS 2.20.8 and newer.",
-        "de": "VIS 2.20.8 und neuer unterstützen."
+        "de": "VIS 2.20.8 und neuer unterstützen.",
+        "ru": "Поддержка VIS 2.20.8 и более новых версий.",
+        "pt": "Compatibilidade com VIS 2.20.8 e versões posteriores.",
+        "nl": "Ondersteuning voor VIS 2.20.8 en nieuwer.",
+        "fr": "Prise en charge de VIS 2.20.8 et versions ultérieures.",
+        "it": "Supporto per VIS 2.20.8 e versioni successive.",
+        "es": "Compatibilidad con VIS 2.20.8 y versiones posteriores.",
+        "pl": "Obsługa VIS 2.20.8 i nowszych wersji.",
+        "uk": "Підтримка VIS 2.20.8 і новіших версій.",
+        "zh-cn": "支持 VIS 2.20.8 及更高版本。"
       },
       "0.0.7": {
         "en": "Prepare a verified public release.",
@@ -108,4 +117,3 @@
   "native": {},
   "instanceObjects": []
 }
-
