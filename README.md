@@ -2,7 +2,7 @@
 
 [Deutsch](doc/de/README.md)
 
-Beta 0.0.9 for VIS 2. Printer overview, cameras and Spoolman are included.
+Beta 0.0.10 for VIS 2. Printer overview, cameras and Spoolman are included.
 
 [Snapmaker U1 product information](https://www.snapmaker.com/en/snapmaker-u1)
 
@@ -42,9 +42,12 @@ For releases, add English changes under `WORK IN PROGRESS`, update the German RE
 
 ## Changelog
 
-### **WORK IN PROGRESS**
+### 0.0.10
 
+- Improve widget language fallback, documentation and Node.js requirements.
 - Add code checks and maintenance automation.
+
+### **WORK IN PROGRESS**
 
 ### 0.0.9
 
