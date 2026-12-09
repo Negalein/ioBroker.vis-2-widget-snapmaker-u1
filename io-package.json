@@ -125,7 +125,11 @@
       "snapmaker",
       "widgets",
       "spoolman"
-    ]
+    ],
+    "docs": {
+      "en": "README.md",
+      "de": "doc/de/README.md"
+    }
   },
   "native": {},
   "instanceObjects": []

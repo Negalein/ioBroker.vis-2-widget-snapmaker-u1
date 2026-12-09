@@ -1,6 +1,6 @@
 # Snapmaker U1 widgets for VIS 2
 
-[Deutsch](README-de.md)
+[Deutsch](doc/de/README.md)
 
 Beta 0.0.9 for VIS 2. Printer overview, cameras and Spoolman are included.
 

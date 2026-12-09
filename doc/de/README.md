@@ -1,6 +1,6 @@
 # Snapmaker-U1-Widgets für VIS 2
 
-[English](README.md)
+[English](../../README.md)
 
 Beta 0.0.9 für VIS 2 mit Druckerübersicht, Kameras und Spoolman.
 
@@ -33,33 +33,3 @@ Jedes Widget besitzt eigene Einstellungen: automatisches, helles oder dunkles Gr
 ## Migration vom Testadapter
 
 Das bisherige Testpaket hieß `iobroker.vis-2-snapmaker-u1`; dieses Paket heißt `iobroker.vis-2-widget-snapmaker-u1`. Vor der Migration alle betroffenen VIS-Projekte exportieren. Das neue Paket installieren, anschließend den alten Testadapter entfernen und den VIS-Editor neu laden. Beide Pakete registrieren dieselben Komponenten-Tags, sodass VIS bei gleichzeitiger Installation möglicherweise nur die alten Widgets lädt. Nach dem Entfernen bestehende Ansichten, Einstellungen und Live-Daten prüfen. Die Komponenten-Tags bleiben gleich; die Projektsicherungen bis zum Abschluss der Prüfung aufbewahren.
-
-## Entwicklung
-
-`npm ci` und `npm test` im Repository. Das Paket ist eigenständig; die VIS-1-Version ist nicht erforderlich. Quellcode MIT, siehe LICENSE.
-
-## Änderungen
-
-### **IN ARBEIT**
-
-- Codeprüfungen und Wartungsautomatisierung ergänzen.
-
-### 0.0.9
-
-- Übersetzungen der Versionshinweise vervollständigt.
-
-### 0.0.8
-
-- VIS 2.20.8 und neuer unterstützen.
-
-### 0.0.7
-
-- Verifizierte öffentliche Veröffentlichung vorbereiten.
-
-### 0.0.6
-
-- Erste öffentliche Beta mit Druckerübersicht, Kamera- und Spoolman-Widgets vorbereitet.
-
-## Lizenz
-
-MIT; siehe [LICENSE](LICENSE).

@@ -21,8 +21,8 @@
     "io-package.json",
     "LICENSE",
     "README.md",
-    "README-de.md",
-    "CHANGELOG_OLD.md"
+    "CHANGELOG_OLD.md",
+    "doc/"
   ],
   "scripts": {
     "test": "node --test test/*.test.mjs",
@@ -41,7 +41,7 @@
     "prettier": "^3.10.2"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "homepage": "https://github.com/Negalein/ioBroker.vis-2-widget-snapmaker-u1",
   "bugs": {
