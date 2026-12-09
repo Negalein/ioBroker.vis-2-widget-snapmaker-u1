@@ -2,7 +2,7 @@
 
 [Deutsch](doc/de/README.md)
 
-Beta 0.0.11 for VIS 2. Printer overview, cameras and Spoolman are included.
+Beta 0.0.12 for VIS 2. Printer overview, cameras and Spoolman are included.
 
 [Snapmaker U1 product information](https://www.snapmaker.com/en/snapmaker-u1)
 
@@ -43,6 +43,10 @@ For releases, add English changes under `WORK IN PROGRESS`, update the German RE
 ## Changelog
 
 ### **WORK IN PROGRESS**
+
+### 0.0.12
+
+- Translate widget configuration labels into all ioBroker languages.
 
 ### 0.0.11
 
