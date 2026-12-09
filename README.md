@@ -2,7 +2,7 @@
 
 [Deutsch](doc/de/README.md)
 
-Beta 0.0.10 for VIS 2. Printer overview, cameras and Spoolman are included.
+Beta 0.0.11 for VIS 2. Printer overview, cameras and Spoolman are included.
 
 [Snapmaker U1 product information](https://www.snapmaker.com/en/snapmaker-u1)
 
@@ -41,6 +41,10 @@ Run `npm ci`, `npm run lint`, and `npm test` in this repository. This package is
 For releases, add English changes under `WORK IN PROGRESS`, update the German README, then run `npm run release -- patch --dry` to preview. The release script prepares the version and tag locally; pushing the tag triggers the existing trusted npm publishing workflow. Older English release notes are archived in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 
 ## Changelog
+
+### 0.0.11
+
+- Update release tooling and Dependabot configuration.
 
 ### 0.0.10
 

@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vis-2-widget-snapmaker-u1",
-    "version": "0.0.10",
+    "version": "0.0.11",
     "news": {
+      "0.0.11": {
+        "en": "Update release tooling and Dependabot configuration.",
+        "de": "Release-Werkzeuge und Dependabot-Konfiguration aktualisieren.",
+        "ru": "Обновлены инструменты выпуска и конфигурация Dependabot.",
+        "pt": "Atualizar as ferramentas de lançamento e a configuração do Dependabot.",
+        "nl": "Releasehulpmiddelen en Dependabot-configuratie bijwerken.",
+        "fr": "Mettre à jour les outils de publication et la configuration de Dependabot.",
+        "it": "Aggiornare gli strumenti di rilascio e la configurazione di Dependabot.",
+        "es": "Actualizar las herramientas de publicación y la configuración de Dependabot.",
+        "pl": "Zaktualizowano narzędzia wydania i konfigurację Dependabot.",
+        "uk": "Оновлено інструменти випуску та конфігурацію Dependabot.",
+        "zh-cn": "更新发布工具和 Dependabot 配置。"
+      },
       "0.0.10": {
         "en": "Improve widget language fallback, documentation, and Node.js requirements.",
         "de": "Sprachrückfall der Widgets, Dokumentation und Node.js-Anforderungen verbessern.",
