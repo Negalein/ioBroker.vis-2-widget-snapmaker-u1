@@ -42,6 +42,8 @@ For releases, add English changes under `WORK IN PROGRESS`, update the German RE
 
 ## Changelog
 
+### **WORK IN PROGRESS**
+
 ### 0.0.11
 
 - Update release tooling and Dependabot configuration.
@@ -50,8 +52,6 @@ For releases, add English changes under `WORK IN PROGRESS`, update the German RE
 
 - Improve widget language fallback, documentation and Node.js requirements.
 - Add code checks and maintenance automation.
-
-### **WORK IN PROGRESS**
 
 ### 0.0.9
 
