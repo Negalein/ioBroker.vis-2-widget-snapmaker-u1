@@ -35,7 +35,7 @@
     "@alcalzone/release-script-plugin-iobroker": "^5.2.0",
     "@iobroker/eslint-config": "^2.3.4",
     "@iobroker/testing": "^6.3.4",
-    "eslint": "^9.39.5",
+    "eslint": "^10.16.0",
     "globals": "^17.6.0",
     "jsdom": "^26.1.0",
     "prettier": "^3.10.2"
