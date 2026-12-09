@@ -21,15 +21,25 @@
     "io-package.json",
     "LICENSE",
     "README.md",
-    "README-de.md"
+    "README-de.md",
+    null,
+    "CHANGELOG_OLD.md"
   ],
   "scripts": {
     "test": "node --test test/*.test.mjs",
-    "test:package": "mocha test/package.cjs --exit"
+    "test:package": "mocha test/package.cjs --exit",
+    "lint": "eslint admin/webcomponents test",
+    "release": "release-script"
   },
   "devDependencies": {
+    "@alcalzone/release-script": "^5.2.1",
+    "@alcalzone/release-script-plugin-iobroker": "^5.2.0",
+    "@iobroker/eslint-config": "^2.3.4",
     "@iobroker/testing": "^6.3.4",
-    "jsdom": "^26.1.0"
+    "eslint": "^9.39.5",
+    "globals": "^17.6.0",
+    "jsdom": "^26.1.0",
+    "prettier": "^3.10.2"
   },
   "engines": {
     "node": ">=20"

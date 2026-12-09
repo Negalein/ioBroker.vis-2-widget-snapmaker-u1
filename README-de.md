@@ -40,6 +40,10 @@ Das bisherige Testpaket hieß `iobroker.vis-2-snapmaker-u1`; dieses Paket heißt
 
 ## Änderungen
 
+### **IN ARBEIT**
+
+- Codeprüfungen und Wartungsautomatisierung ergänzen.
+
 ### 0.0.9
 
 - Übersetzungen der Versionshinweise vervollständigt.

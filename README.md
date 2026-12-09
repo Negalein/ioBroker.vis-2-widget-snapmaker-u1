@@ -36,9 +36,15 @@ The previous test package was `iobroker.vis-2-snapmaker-u1`; this package is `io
 
 ## Development
 
-Run `npm ci` and `npm test` in this repository. This package is independent and does not require the VIS 1 version. The source code is MIT licensed; see [LICENSE](LICENSE).
+Run `npm ci`, `npm run lint`, and `npm test` in this repository. This package is independent and does not require the VIS 1 version. The source code is MIT licensed; see [LICENSE](LICENSE).
+
+For releases, add English changes under `WORK IN PROGRESS`, update the German README, then run `npm run release -- patch --dry` to preview. The release script prepares the version and tag locally; pushing the tag triggers the existing trusted npm publishing workflow. Older English release notes are archived in [CHANGELOG_OLD.md](CHANGELOG_OLD.md).
 
 ## Changelog
+
+### **WORK IN PROGRESS**
+
+- Add code checks and maintenance automation.
 
 ### 0.0.9
 
