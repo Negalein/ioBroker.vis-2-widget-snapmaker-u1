@@ -1,8 +1,47 @@
 {
   "common": {
     "name": "vis-2-widget-snapmaker-u1",
-    "version": "0.0.9",
+    "version": "0.0.12",
     "news": {
+      "0.0.12": {
+        "en": "Translate widget configuration labels into all ioBroker languages.",
+        "de": "Widget-Einstellungen in alle ioBroker-Sprachen übersetzen.",
+        "ru": "Переведены настройки виджетов на все языки ioBroker.",
+        "pt": "Traduzir as configurações dos widgets para todos os idiomas do ioBroker.",
+        "nl": "Widgetinstellingen vertalen naar alle ioBroker-talen.",
+        "fr": "Traduire les paramètres des widgets dans toutes les langues ioBroker.",
+        "it": "Tradurre le impostazioni dei widget in tutte le lingue di ioBroker.",
+        "es": "Traducir los ajustes de los widgets a todos los idiomas de ioBroker.",
+        "pl": "Przetłumaczono ustawienia widżetów na wszystkie języki ioBroker.",
+        "uk": "Перекладено налаштування віджетів усіма мовами ioBroker.",
+        "zh-cn": "将组件设置翻译为所有 ioBroker 语言。"
+      },
+      "0.0.11": {
+        "en": "Update release tooling and Dependabot configuration.",
+        "de": "Release-Werkzeuge und Dependabot-Konfiguration aktualisieren.",
+        "ru": "Обновлены инструменты выпуска и конфигурация Dependabot.",
+        "pt": "Atualizar as ferramentas de lançamento e a configuração do Dependabot.",
+        "nl": "Releasehulpmiddelen en Dependabot-configuratie bijwerken.",
+        "fr": "Mettre à jour les outils de publication et la configuration de Dependabot.",
+        "it": "Aggiornare gli strumenti di rilascio e la configurazione di Dependabot.",
+        "es": "Actualizar las herramientas de publicación y la configuración de Dependabot.",
+        "pl": "Zaktualizowano narzędzia wydania i konfigurację Dependabot.",
+        "uk": "Оновлено інструменти випуску та конфігурацію Dependabot.",
+        "zh-cn": "更新发布工具和 Dependabot 配置。"
+      },
+      "0.0.10": {
+        "en": "Improve widget language fallback, documentation, and Node.js requirements.",
+        "de": "Sprachrückfall der Widgets, Dokumentation und Node.js-Anforderungen verbessern.",
+        "ru": "Улучшены резервный язык виджетов, документация и требования к Node.js.",
+        "pt": "Melhorar o idioma alternativo dos widgets, a documentação e os requisitos do Node.js.",
+        "nl": "Taalterugval van widgets, documentatie en Node.js-vereisten verbeteren.",
+        "fr": "Améliorer la langue de repli des widgets, la documentation et les exigences Node.js.",
+        "it": "Migliorare la lingua alternativa dei widget, la documentazione e i requisiti Node.js.",
+        "es": "Mejorar el idioma alternativo de los widgets, la documentación y los requisitos de Node.js.",
+        "pl": "Poprawiono język zastępczy widżetów, dokumentację i wymagania Node.js.",
+        "uk": "Покращено резервну мову віджетів, документацію та вимоги до Node.js.",
+        "zh-cn": "改进组件的备用语言、文档和 Node.js 要求。"
+      },
       "0.0.9": {
         "en": "Complete translations of release notes.",
         "de": "Übersetzungen der Versionshinweise vervollständigen.",
@@ -125,7 +164,11 @@
       "snapmaker",
       "widgets",
       "spoolman"
-    ]
+    ],
+    "docs": {
+      "en": "README.md",
+      "de": "doc/de/README.md"
+    }
   },
   "native": {},
   "instanceObjects": []

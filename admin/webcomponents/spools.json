@@ -1,42 +1,563 @@
 {
-  "manifestVersion": 1, "tag": "snapmaker-u1-vis2-spools", "module": "./entry.js",
-  "name": { "en": "Snapmaker U1 Spoolman / AFC", "de": "Snapmaker U1 Spoolman / AFC" },
-  "description": { "en": "Four native Spoolman slots", "de": "Vier native Spoolman-Spulen" },
+  "manifestVersion": 1,
+  "tag": "snapmaker-u1-vis2-spools",
+  "module": "./entry.js",
+  "name": {
+    "en": "Snapmaker U1 Spoolman / AFC",
+    "de": "Snapmaker U1 Spoolman / AFC",
+    "ru": "Snapmaker U1 Spoolman / AFC",
+    "pt": "Snapmaker U1 Spoolman / AFC",
+    "nl": "Snapmaker U1 Spoolman / AFC",
+    "fr": "Snapmaker U1 Spoolman / AFC",
+    "it": "Snapmaker U1 Spoolman / AFC",
+    "es": "Snapmaker U1 Spoolman / AFC",
+    "pl": "Snapmaker U1 Spoolman / AFC",
+    "uk": "Snapmaker U1 Spoolman / AFC",
+    "zh-cn": "Snapmaker U1 Spoolman / AFC"
+  },
+  "description": {
+    "en": "Four native Spoolman slots",
+    "de": "Vier native Spoolman-Spulen",
+    "ru": "Четыре слота Spoolman",
+    "pt": "Quatro posições do Spoolman",
+    "nl": "Vier Spoolman-posities",
+    "fr": "Quatre emplacements Spoolman",
+    "it": "Quattro slot Spoolman",
+    "es": "Cuatro posiciones de Spoolman",
+    "pl": "Cztery miejsca Spoolman",
+    "uk": "Чотири слоти Spoolman",
+    "zh-cn": "四个 Spoolman 线轴槽位"
+  },
   "icon": "spools-preview.svg",
-  "size": { "width": 800, "height": 300 },
-  "settings": { "type": "panel", "items": {
-    "instance": { "type": "instance", "adapter": "snapmaker-u1", "label": { "en": "Snapmaker U1 instance", "de": "Snapmaker-U1-Instanz" } },
-    "animate": { "type": "checkbox", "default": false, "label": { "en": "Animate selected spool while printing", "de": "Aktive Spule während des Drucks drehen" } },
-    "appearance": { "type": "header", "text": { "en": "Appearance", "de": "Darstellung" } },
-    "appearanceTheme": { "type": "select", "default": "auto", "label": { "en": "Base theme", "de": "Grunddesign" }, "options": [
-      { "value": "auto", "label": { "en": "Automatic", "de": "Automatisch" } },
-      { "value": "light", "label": { "en": "Light", "de": "Hell" } },
-      { "value": "dark", "label": { "en": "Dark", "de": "Dunkel" } }
-    ] },
-    "panelColor": { "type": "color", "label": { "en": "Panel background", "de": "Panel-Hintergrund" }, "help": { "en": "Empty uses the base theme", "de": "Leer verwendet das Grunddesign" } },
-    "cardColor": { "type": "color", "label": { "en": "Spool card background", "de": "Spulenkarten-Hintergrund" }, "help": { "en": "Empty uses the base theme", "de": "Leer verwendet das Grunddesign" } },
-    "textColor": { "type": "color", "label": { "en": "Text color", "de": "Textfarbe" }, "help": { "en": "Empty uses the base theme", "de": "Leer verwendet das Grunddesign" } },
-    "mutedColor": { "type": "color", "label": { "en": "Secondary text color", "de": "Farbe für Nebentexte" }, "help": { "en": "Empty uses the base theme", "de": "Leer verwendet das Grunddesign" } },
-    "warningColor": { "type": "color", "label": { "en": "Warning border color", "de": "Rahmenfarbe Warnung" } },
-    "alarmColor": { "type": "color", "label": { "en": "Alarm border color", "de": "Rahmenfarbe Alarm" } },
-    "fontPreset": { "type": "select", "default": "default", "label": { "en": "Font", "de": "Schriftart" }, "options": [
-      { "value": "default", "label": { "en": "Default (Arial)", "de": "Standard (Arial)" } },
-      { "value": "arial", "label": "Arial" }, { "value": "verdana", "label": "Verdana" },
-      { "value": "trebuchet", "label": "Trebuchet MS" }, { "value": "georgia", "label": "Georgia" },
-      { "value": "times", "label": "Times New Roman" }, { "value": "courier", "label": "Courier New" },
-      { "value": "system", "label": { "en": "System font", "de": "Systemschrift" } }
-    ] },
-    "fontFamily": { "type": "text", "label": { "en": "Custom font family", "de": "Eigene Schriftart" }, "help": { "en": "Optional font name or CSS font-family list; overrides the font selection. The font must be available on the display device.", "de": "Optionaler Schriftname oder CSS-Schriftliste; hat Vorrang vor der Schriftauswahl. Die Schrift muss auf dem Anzeigegerät verfügbar sein." } },
-    "fontSize": { "type": "number", "min": 8, "max": 60, "step": 1, "default": 14, "label": { "en": "Font size (px)", "de": "Schriftgröße (px)" } },
-    "fontWeight": { "type": "select", "default": "400", "label": { "en": "Font weight", "de": "Schriftstärke" }, "options": [
-      { "value": "400", "label": { "en": "Normal", "de": "Normal" } },
-      { "value": "500", "label": { "en": "Medium", "de": "Mittel" } },
-      { "value": "600", "label": { "en": "Semi-bold", "de": "Halbfett" } },
-      { "value": "700", "label": { "en": "Bold", "de": "Fett" } },
-      { "value": "800", "label": { "en": "Extra bold", "de": "Extrafett" } }
-    ] },
-    "fontItalic": { "type": "checkbox", "default": false, "label": { "en": "Italic", "de": "Kursiv" } },
-    "fontUnderline": { "type": "checkbox", "default": false, "label": { "en": "Underline", "de": "Unterstrichen" } }
-  } }
+  "size": {
+    "width": 800,
+    "height": 300
+  },
+  "settings": {
+    "type": "panel",
+    "items": {
+      "instance": {
+        "type": "instance",
+        "adapter": "snapmaker-u1",
+        "label": {
+          "en": "Snapmaker U1 instance",
+          "de": "Snapmaker-U1-Instanz",
+          "ru": "Экземпляр Snapmaker U1",
+          "pt": "Instância do Snapmaker U1",
+          "nl": "Snapmaker U1-instantie",
+          "fr": "Instance Snapmaker U1",
+          "it": "Istanza Snapmaker U1",
+          "es": "Instancia Snapmaker U1",
+          "pl": "Instancja Snapmakera U1",
+          "uk": "Примірник Snapmaker U1",
+          "zh-cn": "Snapmaker U1 实例"
+        }
+      },
+      "animate": {
+        "type": "checkbox",
+        "default": false,
+        "label": {
+          "en": "Animate selected spool while printing",
+          "de": "Aktive Spule während des Drucks drehen",
+          "ru": "Вращать выбранную катушку во время печати",
+          "pt": "Girar o carretel selecionado durante a impressão",
+          "nl": "Geselecteerde spoel draaien tijdens het afdrukken",
+          "fr": "Faire tourner la bobine sélectionnée pendant l’impression",
+          "it": "Ruota la bobina selezionata durante la stampa",
+          "es": "Girar la bobina seleccionada durante la impresión",
+          "pl": "Obracaj wybraną szpulę podczas drukowania",
+          "uk": "Обертати вибрану котушку під час друку",
+          "zh-cn": "打印时旋转所选线轴"
+        }
+      },
+      "appearance": {
+        "type": "header",
+        "text": {
+          "en": "Appearance",
+          "de": "Darstellung",
+          "ru": "Внешний вид",
+          "pt": "Aparência",
+          "nl": "Uiterlijk",
+          "fr": "Apparence",
+          "it": "Aspetto",
+          "es": "Apariencia",
+          "pl": "Wygląd",
+          "uk": "Зовнішній вигляд",
+          "zh-cn": "外观"
+        }
+      },
+      "appearanceTheme": {
+        "type": "select",
+        "default": "auto",
+        "label": {
+          "en": "Base theme",
+          "de": "Grunddesign",
+          "ru": "Базовая тема",
+          "pt": "Tema básico",
+          "nl": "Basisthema",
+          "fr": "Thème de base",
+          "it": "Tema di base",
+          "es": "Tema base",
+          "pl": "Motyw bazowy",
+          "uk": "Основна тема",
+          "zh-cn": "基础主题"
+        },
+        "options": [
+          {
+            "value": "auto",
+            "label": {
+              "en": "Automatic",
+              "de": "Automatisch",
+              "ru": "Автоматический",
+              "pt": "Automático",
+              "nl": "Automatisch",
+              "fr": "Automatique",
+              "it": "Automatico",
+              "es": "Automático",
+              "pl": "Automatyczny",
+              "uk": "Автоматичний",
+              "zh-cn": "自动"
+            }
+          },
+          {
+            "value": "light",
+            "label": {
+              "en": "Light",
+              "de": "Hell",
+              "ru": "Светлая",
+              "pt": "Claro",
+              "nl": "Licht",
+              "fr": "Clair",
+              "it": "Chiaro",
+              "es": "Claro",
+              "pl": "Jasny",
+              "uk": "Світла",
+              "zh-cn": "浅色"
+            }
+          },
+          {
+            "value": "dark",
+            "label": {
+              "en": "Dark",
+              "de": "Dunkel",
+              "ru": "Тёмная",
+              "pt": "Escuro",
+              "nl": "Donker",
+              "fr": "Sombre",
+              "it": "Scuro",
+              "es": "Oscuro",
+              "pl": "Ciemny",
+              "uk": "Темна",
+              "zh-cn": "深色"
+            }
+          }
+        ]
+      },
+      "panelColor": {
+        "type": "color",
+        "label": {
+          "en": "Panel background",
+          "de": "Panel-Hintergrund",
+          "ru": "Фон панели",
+          "pt": "Fundo do painel",
+          "nl": "Paneelachtergrond",
+          "fr": "Fond du panneau",
+          "it": "Sfondo del pannello",
+          "es": "Fondo del panel",
+          "pl": "Tło panelu",
+          "uk": "Фон панелі",
+          "zh-cn": "面板背景"
+        },
+        "help": {
+          "en": "Empty uses the base theme",
+          "de": "Leer verwendet das Grunddesign",
+          "ru": "Если пусто, используется базовая тема",
+          "pt": "Em branco, usa o tema básico",
+          "nl": "Leeg gebruikt het basisthema",
+          "fr": "Vide : utilise le thème de base",
+          "it": "Se vuoto, usa il tema di base",
+          "es": "Vacío utiliza el tema base",
+          "pl": "Puste pole używa motywu bazowego",
+          "uk": "Якщо порожньо, використовується основна тема",
+          "zh-cn": "留空时使用基础主题"
+        }
+      },
+      "cardColor": {
+        "type": "color",
+        "label": {
+          "en": "Spool card background",
+          "de": "Spulenkarten-Hintergrund",
+          "ru": "Фон карточки катушки",
+          "pt": "Fundo do cartão do carretel",
+          "nl": "Achtergrond van spoelkaart",
+          "fr": "Fond de la carte de bobine",
+          "it": "Sfondo della scheda bobina",
+          "es": "Fondo de la tarjeta de bobina",
+          "pl": "Tło karty szpuli",
+          "uk": "Фон картки котушки",
+          "zh-cn": "线轴卡片背景"
+        },
+        "help": {
+          "en": "Empty uses the base theme",
+          "de": "Leer verwendet das Grunddesign",
+          "ru": "Если пусто, используется базовая тема",
+          "pt": "Em branco, usa o tema básico",
+          "nl": "Leeg gebruikt het basisthema",
+          "fr": "Vide : utilise le thème de base",
+          "it": "Se vuoto, usa il tema di base",
+          "es": "Vacío utiliza el tema base",
+          "pl": "Puste pole używa motywu bazowego",
+          "uk": "Якщо порожньо, використовується основна тема",
+          "zh-cn": "留空时使用基础主题"
+        }
+      },
+      "textColor": {
+        "type": "color",
+        "label": {
+          "en": "Text color",
+          "de": "Textfarbe",
+          "ru": "Цвет текста",
+          "pt": "Cor do texto",
+          "nl": "Tekstkleur",
+          "fr": "Couleur du texte",
+          "it": "Colore del testo",
+          "es": "Color del texto",
+          "pl": "Kolor tekstu",
+          "uk": "Колір тексту",
+          "zh-cn": "文字颜色"
+        },
+        "help": {
+          "en": "Empty uses the base theme",
+          "de": "Leer verwendet das Grunddesign",
+          "ru": "Если пусто, используется базовая тема",
+          "pt": "Em branco, usa o tema básico",
+          "nl": "Leeg gebruikt het basisthema",
+          "fr": "Vide : utilise le thème de base",
+          "it": "Se vuoto, usa il tema di base",
+          "es": "Vacío utiliza el tema base",
+          "pl": "Puste pole używa motywu bazowego",
+          "uk": "Якщо порожньо, використовується основна тема",
+          "zh-cn": "留空时使用基础主题"
+        }
+      },
+      "mutedColor": {
+        "type": "color",
+        "label": {
+          "en": "Secondary text color",
+          "de": "Farbe für Nebentexte",
+          "ru": "Дополнительный цвет текста",
+          "pt": "Cor do texto secundário",
+          "nl": "Secundaire tekstkleur",
+          "fr": "Couleur du texte secondaire",
+          "it": "Colore del testo secondario",
+          "es": "Color de texto secundario",
+          "pl": "Dodatkowy kolor tekstu",
+          "uk": "Вторинний колір тексту",
+          "zh-cn": "辅助文字颜色"
+        },
+        "help": {
+          "en": "Empty uses the base theme",
+          "de": "Leer verwendet das Grunddesign",
+          "ru": "Если пусто, используется базовая тема",
+          "pt": "Em branco, usa o tema básico",
+          "nl": "Leeg gebruikt het basisthema",
+          "fr": "Vide : utilise le thème de base",
+          "it": "Se vuoto, usa il tema di base",
+          "es": "Vacío utiliza el tema base",
+          "pl": "Puste pole używa motywu bazowego",
+          "uk": "Якщо порожньо, використовується основна тема",
+          "zh-cn": "留空时使用基础主题"
+        }
+      },
+      "warningColor": {
+        "type": "color",
+        "label": {
+          "en": "Warning border color",
+          "de": "Rahmenfarbe Warnung",
+          "ru": "Цвет рамки предупреждения",
+          "pt": "Cor da borda de aviso",
+          "nl": "Waarschuwingsrandkleur",
+          "fr": "Couleur de la bordure d'avertissement",
+          "it": "Colore del bordo di avviso",
+          "es": "Color del borde de advertencia",
+          "pl": "Kolor obramowania ostrzegawczego",
+          "uk": "Колір рамки попередження",
+          "zh-cn": "警告边框颜色"
+        }
+      },
+      "alarmColor": {
+        "type": "color",
+        "label": {
+          "en": "Alarm border color",
+          "de": "Rahmenfarbe Alarm",
+          "ru": "Цвет границы тревоги",
+          "pt": "Cor da borda do alarme",
+          "nl": "Kleur alarmrand",
+          "fr": "Couleur de la bordure de l'alarme",
+          "it": "Colore del bordo dell'allarme",
+          "es": "Color del borde de la alarma",
+          "pl": "Kolor obramowania alarmu",
+          "uk": "Колір рамки сигналізації",
+          "zh-cn": "报警边框颜色"
+        }
+      },
+      "fontPreset": {
+        "type": "select",
+        "default": "default",
+        "label": {
+          "en": "Font",
+          "de": "Schriftart",
+          "ru": "Шрифт",
+          "pt": "Fonte",
+          "nl": "Lettertype",
+          "fr": "Police",
+          "it": "Carattere",
+          "es": "fuente",
+          "pl": "Czcionka",
+          "uk": "Шрифт",
+          "zh-cn": "字体"
+        },
+        "options": [
+          {
+            "value": "default",
+            "label": {
+              "en": "Default (Arial)",
+              "de": "Standard (Arial)",
+              "ru": "По умолчанию (Arial)",
+              "pt": "Padrão (Arial)",
+              "nl": "Standaard (Arial)",
+              "fr": "Par défaut (Arial)",
+              "it": "Predefinito (Arial)",
+              "es": "Predeterminado (Arial)",
+              "pl": "Domyślny (Arial)",
+              "uk": "За замовчуванням (Arial)",
+              "zh-cn": "默认（Arial）"
+            }
+          },
+          {
+            "value": "arial",
+            "label": "Arial"
+          },
+          {
+            "value": "verdana",
+            "label": "Verdana"
+          },
+          {
+            "value": "trebuchet",
+            "label": "Trebuchet MS"
+          },
+          {
+            "value": "georgia",
+            "label": "Georgia"
+          },
+          {
+            "value": "times",
+            "label": "Times New Roman"
+          },
+          {
+            "value": "courier",
+            "label": "Courier New"
+          },
+          {
+            "value": "system",
+            "label": {
+              "en": "System font",
+              "de": "Systemschrift",
+              "ru": "Системный шрифт",
+              "pt": "Fonte do sistema",
+              "nl": "Systeemlettertype",
+              "fr": "Police système",
+              "it": "Carattere di sistema",
+              "es": "Fuente del sistema",
+              "pl": "Czcionka systemowa",
+              "uk": "Системний шрифт",
+              "zh-cn": "系统字体"
+            }
+          }
+        ]
+      },
+      "fontFamily": {
+        "type": "text",
+        "label": {
+          "en": "Custom font family",
+          "de": "Eigene Schriftart",
+          "ru": "Пользовательское семейство шрифтов",
+          "pt": "Família de fontes personalizadas",
+          "nl": "Aangepaste lettertypefamilie",
+          "fr": "Famille de polices personnalisée",
+          "it": "Famiglia di caratteri personalizzata",
+          "es": "Familia de fuentes personalizadas",
+          "pl": "Niestandardowa rodzina czcionek",
+          "uk": "Настроюване сімейство шрифтів",
+          "zh-cn": "自定义字体系列"
+        },
+        "help": {
+          "en": "Optional font name or CSS font-family list; overrides the font selection. The font must be available on the display device.",
+          "de": "Optionaler Schriftname oder CSS-Schriftliste; hat Vorrang vor der Schriftauswahl. Die Schrift muss auf dem Anzeigegerät verfügbar sein.",
+          "ru": "Необязательное имя шрифта или список семейств шрифтов CSS; переопределяет выбор шрифта. Шрифт должен быть доступен на устройстве отображения.",
+          "pt": "Nome da fonte opcional ou lista da família de fontes CSS; substitui a seleção da fonte. A fonte deve estar disponível no dispositivo de exibição.",
+          "nl": "Optionele lettertypenaam of CSS-lettertypefamilielijst; overschrijft de lettertypeselectie. Het lettertype moet beschikbaar zijn op het weergaveapparaat.",
+          "fr": "Nom de police facultatif ou liste de familles de polices CSS ; remplace la sélection de police. La police doit être disponible sur le périphérique d'affichage.",
+          "it": "Nome del carattere opzionale o elenco della famiglia di caratteri CSS; sovrascrive la selezione del carattere. Il carattere deve essere disponibile sul dispositivo di visualizzazione.",
+          "es": "Nombre de fuente opcional o lista de familia de fuentes CSS; anula la selección de fuente. La fuente debe estar disponible en el dispositivo de visualización.",
+          "pl": "Opcjonalna nazwa czcionki lub lista rodzin czcionek CSS; zastępuje wybór czcionki. Czcionka musi być dostępna na urządzeniu wyświetlającym.",
+          "uk": "Додаткова назва шрифту або список сімейства шрифтів CSS; перекриває вибір шрифту. Шрифт повинен бути доступний на дисплеї.",
+          "zh-cn": "可选的字体名称或 CSS 字体系列列表；覆盖字体选择。该字体必须在显示设备上可用。"
+        }
+      },
+      "fontSize": {
+        "type": "number",
+        "min": 8,
+        "max": 60,
+        "step": 1,
+        "default": 14,
+        "label": {
+          "en": "Font size (px)",
+          "de": "Schriftgröße (px)",
+          "ru": "Размер шрифта (пикселей)",
+          "pt": "Tamanho da fonte (px)",
+          "nl": "Lettergrootte (px)",
+          "fr": "Taille de la police (px)",
+          "it": "Dimensione carattere (px)",
+          "es": "Tamaño de fuente (px)",
+          "pl": "Rozmiar czcionki (px)",
+          "uk": "Розмір шрифту (px)",
+          "zh-cn": "字体大小（像素）"
+        }
+      },
+      "fontWeight": {
+        "type": "select",
+        "default": "400",
+        "label": {
+          "en": "Font weight",
+          "de": "Schriftstärke",
+          "ru": "Насыщенность шрифта",
+          "pt": "Espessura da fonte",
+          "nl": "Lettergewicht",
+          "fr": "Graisse de la police",
+          "it": "Spessore del carattere",
+          "es": "Grosor de fuente",
+          "pl": "Grubość czcionki",
+          "uk": "Товщина шрифту",
+          "zh-cn": "字体粗细"
+        },
+        "options": [
+          {
+            "value": "400",
+            "label": {
+              "en": "Normal",
+              "de": "Normal",
+              "ru": "Обычный",
+              "pt": "Normal",
+              "nl": "Normaal",
+              "fr": "Normal",
+              "it": "Normale",
+              "es": "Normal",
+              "pl": "Normalna",
+              "uk": "Звичайний",
+              "zh-cn": "常规"
+            }
+          },
+          {
+            "value": "500",
+            "label": {
+              "en": "Medium",
+              "de": "Mittel",
+              "ru": "Средний",
+              "pt": "Médio",
+              "nl": "Gemiddeld",
+              "fr": "Moyen",
+              "it": "Medio",
+              "es": "Medio",
+              "pl": "Średnia",
+              "uk": "Середній",
+              "zh-cn": "中等"
+            }
+          },
+          {
+            "value": "600",
+            "label": {
+              "en": "Semi-bold",
+              "de": "Halbfett",
+              "ru": "Полужирный",
+              "pt": "Seminegrito",
+              "nl": "Halfvet",
+              "fr": "Semi-gras",
+              "it": "Semigrassetto",
+              "es": "Seminegrita",
+              "pl": "Półgruba",
+              "uk": "Напівжирний",
+              "zh-cn": "半粗体"
+            }
+          },
+          {
+            "value": "700",
+            "label": {
+              "en": "Bold",
+              "de": "Fett",
+              "ru": "Жирный",
+              "pt": "Negrito",
+              "nl": "Vet",
+              "fr": "Gras",
+              "it": "Grassetto",
+              "es": "Negrita",
+              "pl": "Pogrubiona",
+              "uk": "Жирний",
+              "zh-cn": "粗体"
+            }
+          },
+          {
+            "value": "800",
+            "label": {
+              "en": "Extra bold",
+              "de": "Extrafett",
+              "ru": "Очень жирный",
+              "pt": "Extra negrito",
+              "nl": "Extra vet",
+              "fr": "Extra gras",
+              "it": "Nerissimo",
+              "es": "Extra negrita",
+              "pl": "Bardzo gruba",
+              "uk": "Дуже жирний",
+              "zh-cn": "特粗体"
+            }
+          }
+        ]
+      },
+      "fontItalic": {
+        "type": "checkbox",
+        "default": false,
+        "label": {
+          "en": "Italic",
+          "de": "Kursiv",
+          "ru": "Курсив",
+          "pt": "Itálico",
+          "nl": "Cursief",
+          "fr": "Italique",
+          "it": "Corsivo",
+          "es": "cursiva",
+          "pl": "Kursywa",
+          "uk": "Курсив",
+          "zh-cn": "斜体"
+        }
+      },
+      "fontUnderline": {
+        "type": "checkbox",
+        "default": false,
+        "label": {
+          "en": "Underline",
+          "de": "Unterstrichen",
+          "ru": "Подчеркнуть",
+          "pt": "Sublinhado",
+          "nl": "Onderstreep",
+          "fr": "Souligner",
+          "it": "Sottolineare",
+          "es": "subrayado",
+          "pl": "Podkreśl",
+          "uk": "Підкреслити",
+          "zh-cn": "下划线"
+        }
+      }
+    }
+  }
 }
-

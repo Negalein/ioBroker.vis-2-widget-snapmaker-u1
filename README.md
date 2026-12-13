@@ -1,8 +1,8 @@
 # Snapmaker U1 widgets for VIS 2
 
-[Deutsch](README-de.md)
+[Deutsch](doc/de/README.md)
 
-Beta 0.0.9 for VIS 2. Printer overview, cameras and Spoolman are included.
+Beta 0.0.12 for VIS 2. Printer overview, cameras and Spoolman are included.
 
 [Snapmaker U1 product information](https://www.snapmaker.com/en/snapmaker-u1)
 
@@ -44,6 +44,17 @@ For releases, add English changes under `WORK IN PROGRESS`, update the German RE
 
 ### **WORK IN PROGRESS**
 
+### 0.0.12
+
+- Translate widget configuration labels into all ioBroker languages.
+
+### 0.0.11
+
+- Update release tooling and Dependabot configuration.
+
+### 0.0.10
+
+- Improve widget language fallback, documentation and Node.js requirements.
 - Add code checks and maintenance automation.
 
 ### 0.0.9
