@@ -157,7 +157,8 @@
     "webComponents": [
       "webcomponents/spools.json",
       "webcomponents/overview.json",
-      "webcomponents/media.json"
+      "webcomponents/media.json",
+      "webcomponents/compact.json"
     ],
     "keywords": [
       "visualization",

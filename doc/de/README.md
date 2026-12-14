@@ -6,6 +6,12 @@ Beta 0.0.12 für VIS 2 mit Druckerübersicht, Kameras und Spoolman.
 
 [Snapmaker U1 – Herstellerinformationen](https://www.snapmaker.com/en/snapmaker-u1)
 
+## Kompakte Statuskachel
+
+**Snapmaker U1 Kompaktstatus** zeigt Druckstatus, Dateiname, Fortschritt und Restzeit auf kleiner Fläche. Die Kachel aktualisiert sich automatisch und bleibt schreibgeschützt. Bei fehlender Verbindung werden keine alten Druckwerte angezeigt. Die Kachel kann unabhängig von Druckvorschau und Kameras platziert werden.
+
+In Aura ist die Kachel in **Web-Komponenten** zu finden. Falls beim separaten Medien-Widget die Vollbild-Knöpfe nicht reagieren, unter **Klick auf die Komponente** den Wert **Komponente** wählen; eine Kachel-Klickaktion wird dann nicht ausgeführt.
+
 ## Voraussetzungen
 
 VIS 2.20.8 oder neuer, js-controller 7.2.5 und Snapmaker-U1-Adapter 0.0.14; Spoolman muss im Hauptadapter eingerichtet sein. Das Widget liest nur native Zustände und schreibt keine Daten. Ein Browser mit ES-Modulen und Web Components ist erforderlich. Version 0.0.8 wurde mit VIS 2.20.8 auf einem ioBroker-Testsystem geprüft.
