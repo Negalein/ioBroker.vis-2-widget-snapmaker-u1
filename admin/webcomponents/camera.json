@@ -1,0 +1,295 @@
+{
+  "manifestVersion": 1,
+  "tag": "snapmaker-u1-vis2-camera",
+  "module": "./entry.js",
+  "name": {
+    "en": "Snapmaker U1 Single Camera",
+    "de": "Snapmaker U1 Einzelkamera",
+    "ru": "Snapmaker U1 Одна камера",
+    "pt": "Snapmaker U1 Câmara individual",
+    "nl": "Snapmaker U1 Enkele camera",
+    "fr": "Snapmaker U1 Caméra seule",
+    "it": "Snapmaker U1 Telecamera singola",
+    "es": "Snapmaker U1 Cámara individual",
+    "pl": "Snapmaker U1 Pojedyncza kamera",
+    "uk": "Snapmaker U1 Одна камера",
+    "zh-cn": "Snapmaker U1 单摄像头"
+  },
+  "description": {
+    "en": "One camera stream with fullscreen",
+    "de": "Ein Kamerastream mit Vollbild",
+    "ru": "Один поток камеры с полноэкранным режимом",
+    "pt": "Um fluxo de câmara com ecrã inteiro",
+    "nl": "Eén camerastream met volledig scherm",
+    "fr": "Un flux de caméra en plein écran",
+    "it": "Un flusso video a schermo intero",
+    "es": "Un flujo de cámara con pantalla completa",
+    "pl": "Jeden strumień kamery z pełnym ekranem",
+    "uk": "Один потік камери з повноекранним режимом",
+    "zh-cn": "支持全屏的单路摄像头视频流"
+  },
+  "icon": "camera-preview.svg",
+  "size": {
+    "width": 480,
+    "height": 270
+  },
+  "settings": {
+    "type": "panel",
+    "items": {
+      "cameraStateId": {
+        "type": "objectId",
+        "label": {
+          "en": "Stream state ID",
+          "de": "Stream-Datenpunkt",
+          "ru": "Идентификатор состояния потока",
+          "pt": "ID do estado do fluxo",
+          "nl": "Gegevenspunt van de stream",
+          "fr": "Identifiant d’état du flux",
+          "it": "ID dello stato del flusso",
+          "es": "ID del estado del flujo",
+          "pl": "Identyfikator stanu strumienia",
+          "uk": "Ідентифікатор стану потоку",
+          "zh-cn": "视频流状态 ID"
+        },
+        "help": {
+          "en": "Choose a state containing a camera stream URL",
+          "de": "Datenpunkt mit einer Kamera-Stream-URL auswählen",
+          "ru": "Выберите состояние, содержащее URL-адрес потока камеры.",
+          "pt": "Escolha um estado que contenha um URL de stream de câmera",
+          "nl": "Kies een staat die een camerastream-URL bevat",
+          "fr": "Choisissez un état contenant une URL de flux de caméra",
+          "it": "Scegli uno stato contenente l'URL dello streaming della telecamera",
+          "es": "Elija un estado que contenga una URL de transmisión de cámara",
+          "pl": "Wybierz stan zawierający adres URL strumienia z kamery",
+          "uk": "Виберіть стан, що містить URL-адресу потоку камери",
+          "zh-cn": "选择包含摄像头流 URL 的状态"
+        }
+      },
+      "cameraMode": {
+        "type": "select",
+        "default": "iframe",
+        "label": {
+          "en": "Stream format",
+          "de": "Stream-Format",
+          "ru": "Формат потока",
+          "pt": "Formato do fluxo",
+          "nl": "Streamformaat",
+          "fr": "Format du flux",
+          "it": "Formato del flusso",
+          "es": "Formato del flujo",
+          "pl": "Format strumienia",
+          "uk": "Формат потоку",
+          "zh-cn": "视频流格式"
+        },
+        "options": [
+          {
+            "value": "iframe",
+            "label": "WebRTC / HTML"
+          },
+          {
+            "value": "mjpeg",
+            "label": "MJPEG"
+          }
+        ]
+      },
+      "appearance": {
+        "type": "header",
+        "text": {
+          "en": "Appearance",
+          "de": "Darstellung",
+          "ru": "Внешний вид",
+          "pt": "Aparência",
+          "nl": "Uiterlijk",
+          "fr": "Apparence",
+          "it": "Aspetto",
+          "es": "Apariencia",
+          "pl": "Wygląd",
+          "uk": "Зовнішній вигляд",
+          "zh-cn": "外观"
+        }
+      },
+      "panelColor": {
+        "type": "color",
+        "label": {
+          "en": "Panel background",
+          "de": "Panel-Hintergrund",
+          "ru": "Фон панели",
+          "pt": "Fundo do painel",
+          "nl": "Paneelachtergrond",
+          "fr": "Fond du panneau",
+          "it": "Sfondo del pannello",
+          "es": "Fondo del panel",
+          "pl": "Tło panelu",
+          "uk": "Фон панелі",
+          "zh-cn": "面板背景"
+        },
+        "help": {
+          "en": "Empty uses the base theme",
+          "de": "Leer verwendet das Grunddesign",
+          "ru": "Если пусто, используется базовая тема",
+          "pt": "Em branco, usa o tema básico",
+          "nl": "Leeg gebruikt het basisthema",
+          "fr": "Vide : utilise le thème de base",
+          "it": "Se vuoto, usa il tema di base",
+          "es": "Vacío utiliza el tema base",
+          "pl": "Puste pole używa motywu bazowego",
+          "uk": "Якщо порожньо, використовується основна тема",
+          "zh-cn": "留空时使用基础主题"
+        }
+      },
+      "textColor": {
+        "type": "color",
+        "label": {
+          "en": "Text color",
+          "de": "Textfarbe",
+          "ru": "Цвет текста",
+          "pt": "Cor do texto",
+          "nl": "Tekstkleur",
+          "fr": "Couleur du texte",
+          "it": "Colore del testo",
+          "es": "Color del texto",
+          "pl": "Kolor tekstu",
+          "uk": "Колір тексту",
+          "zh-cn": "文字颜色"
+        },
+        "help": {
+          "en": "Empty uses the base theme",
+          "de": "Leer verwendet das Grunddesign",
+          "ru": "Если пусто, используется базовая тема",
+          "pt": "Em branco, usa o tema básico",
+          "nl": "Leeg gebruikt het basisthema",
+          "fr": "Vide : utilise le thème de base",
+          "it": "Se vuoto, usa il tema di base",
+          "es": "Vacío utiliza el tema base",
+          "pl": "Puste pole używa motywu bazowego",
+          "uk": "Якщо порожньо, використовується основна тема",
+          "zh-cn": "留空时使用基础主题"
+        }
+      },
+      "fontPreset": {
+        "type": "select",
+        "default": "default",
+        "label": {
+          "en": "Font",
+          "de": "Schriftart",
+          "ru": "Шрифт",
+          "pt": "Fonte",
+          "nl": "Lettertype",
+          "fr": "Police",
+          "it": "Carattere",
+          "es": "fuente",
+          "pl": "Czcionka",
+          "uk": "Шрифт",
+          "zh-cn": "字体"
+        },
+        "options": [
+          {
+            "value": "default",
+            "label": {
+              "en": "Default (Arial)",
+              "de": "Standard (Arial)",
+              "ru": "По умолчанию (Arial)",
+              "pt": "Padrão (Arial)",
+              "nl": "Standaard (Arial)",
+              "fr": "Par défaut (Arial)",
+              "it": "Predefinito (Arial)",
+              "es": "Predeterminado (Arial)",
+              "pl": "Domyślny (Arial)",
+              "uk": "За замовчуванням (Arial)",
+              "zh-cn": "默认（Arial）"
+            }
+          },
+          {
+            "value": "arial",
+            "label": "Arial"
+          },
+          {
+            "value": "verdana",
+            "label": "Verdana"
+          },
+          {
+            "value": "trebuchet",
+            "label": "Trebuchet MS"
+          },
+          {
+            "value": "georgia",
+            "label": "Georgia"
+          },
+          {
+            "value": "times",
+            "label": "Times New Roman"
+          },
+          {
+            "value": "courier",
+            "label": "Courier New"
+          },
+          {
+            "value": "system",
+            "label": {
+              "en": "System font",
+              "de": "Systemschrift",
+              "ru": "Системный шрифт",
+              "pt": "Fonte do sistema",
+              "nl": "Systeemlettertype",
+              "fr": "Police système",
+              "it": "Carattere di sistema",
+              "es": "Fuente del sistema",
+              "pl": "Czcionka systemowa",
+              "uk": "Системний шрифт",
+              "zh-cn": "系统字体"
+            }
+          }
+        ]
+      },
+      "fontFamily": {
+        "type": "text",
+        "label": {
+          "en": "Custom font family",
+          "de": "Eigene Schriftart",
+          "ru": "Пользовательское семейство шрифтов",
+          "pt": "Família de fontes personalizadas",
+          "nl": "Aangepaste lettertypefamilie",
+          "fr": "Famille de polices personnalisée",
+          "it": "Famiglia di caratteri personalizzata",
+          "es": "Familia de fuentes personalizadas",
+          "pl": "Niestandardowa rodzina czcionek",
+          "uk": "Настроюване сімейство шрифтів",
+          "zh-cn": "自定义字体系列"
+        },
+        "help": {
+          "en": "Optional font name or CSS font-family list; overrides the font selection. The font must be available on the display device.",
+          "de": "Optionaler Schriftname oder CSS-Schriftliste; hat Vorrang vor der Schriftauswahl. Die Schrift muss auf dem Anzeigegerät verfügbar sein.",
+          "ru": "Необязательное имя шрифта или список семейств шрифтов CSS; переопределяет выбор шрифта. Шрифт должен быть доступен на устройстве отображения.",
+          "pt": "Nome da fonte opcional ou lista da família de fontes CSS; substitui a seleção da fonte. A fonte deve estar disponível no dispositivo de exibição.",
+          "nl": "Optionele lettertypenaam of CSS-lettertypefamilielijst; overschrijft de lettertypeselectie. Het lettertype moet beschikbaar zijn op het weergaveapparaat.",
+          "fr": "Nom de police facultatif ou liste de familles de polices CSS ; remplace la sélection de police. La police doit être disponible sur le périphérique d'affichage.",
+          "it": "Nome del carattere opzionale o elenco della famiglia di caratteri CSS; sovrascrive la selezione del carattere. Il carattere deve essere disponibile sul dispositivo di visualizzazione.",
+          "es": "Nombre de fuente opcional o lista de familia de fuentes CSS; anula la selección de fuente. La fuente debe estar disponible en el dispositivo de visualización.",
+          "pl": "Opcjonalna nazwa czcionki lub lista rodzin czcionek CSS; zastępuje wybór czcionki. Czcionka musi być dostępna na urządzeniu wyświetlającym.",
+          "uk": "Додаткова назва шрифту або список сімейства шрифтів CSS; перекриває вибір шрифту. Шрифт повинен бути доступний на дисплеї.",
+          "zh-cn": "可选的字体名称或 CSS 字体系列列表；覆盖字体选择。该字体必须在显示设备上可用。"
+        }
+      },
+      "fontSize": {
+        "type": "number",
+        "min": 8,
+        "max": 60,
+        "step": 1,
+        "default": 14,
+        "label": {
+          "en": "Font size (px)",
+          "de": "Schriftgröße (px)",
+          "ru": "Размер шрифта (пикселей)",
+          "pt": "Tamanho da fonte (px)",
+          "nl": "Lettergrootte (px)",
+          "fr": "Taille de la police (px)",
+          "it": "Dimensione carattere (px)",
+          "es": "Tamaño de fuente (px)",
+          "pl": "Rozmiar czcionki (px)",
+          "uk": "Розмір шрифту (px)",
+          "zh-cn": "字体大小（像素）"
+        }
+      }
+    }
+  }
+}

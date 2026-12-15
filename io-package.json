@@ -171,7 +171,8 @@
       "webcomponents/spools.json",
       "webcomponents/overview.json",
       "webcomponents/media.json",
-      "webcomponents/compact.json"
+      "webcomponents/compact.json",
+      "webcomponents/camera.json"
     ],
     "keywords": [
       "visualization",
