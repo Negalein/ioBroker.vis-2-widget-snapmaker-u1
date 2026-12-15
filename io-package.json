@@ -185,7 +185,8 @@
       "webcomponents/overview.json",
       "webcomponents/media.json",
       "webcomponents/compact.json",
-      "webcomponents/camera.json"
+      "webcomponents/camera.json",
+      "webcomponents/temperature.json"
     ],
     "keywords": [
       "visualization",
