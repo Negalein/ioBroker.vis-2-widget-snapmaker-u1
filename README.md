@@ -2,9 +2,11 @@
 
 [Deutsch](doc/de/README.md)
 
-Beta 0.0.15 for VIS 2. Printer overview, cameras and Spoolman are included.
+Beta 0.0.16 for VIS 2. Printer overview, cameras and Spoolman are included.
 
 [Snapmaker U1 product information](https://www.snapmaker.com/en/snapmaker-u1)
+
+> **Safety notice:** Manual X/Y/Z movement and homing (including Home All) have been removed. During testing, a manual Z move could bring the print bed into contact with the toolhead. Reported coordinates and travel limits do not guarantee physical clearance. Use main adapter v0.0.16 or newer to also disable old ioBroker axis commands. Print preview, Pause and Resume remain available.
 
 ## Print preview
 
@@ -17,8 +19,6 @@ In Aura, set **Click on component** to **Component** to pass fullscreen clicks t
 **Snapmaker U1 Print Controls** sends only Pause or Resume, after an explicit confirmation, through the main adapter. Requires Snapmaker U1 adapter 0.0.15 or newer, explicit PAXX12 mode and permission to write the corresponding job states. Only the matching action for the current job is available. The widget shows success only after the printer state changes; if there is no confirmation, verify the printer before retrying. No commands are sent in edit mode.
 
 In Aura, set **Click on component** to **Component** to pass button clicks through.
-
-Manual X/Y/Z movements and homing (including Home All) are not available through ioBroker. Testing revealed that a manual Z move can bring the bed into contact with the toolhead. Reported coordinates and axis limits do not establish safe physical clearance, so we removed these controls rather than relying on them. Pause and Resume remain available.
 
 ## Temperature history
 
@@ -73,6 +73,11 @@ For releases, add English changes under `WORK IN PROGRESS`, update the German RE
 ## Changelog
 
 ### **WORK IN PROGRESS**
+
+### 0.0.16 (2026-12-16)
+
+- Safety: Remove manual X/Y/Z movement and homing (Home All).
+- Add a dedicated print preview and confirmed Pause/Resume controls without manual axis movement.
 
 ### 0.0.15
 

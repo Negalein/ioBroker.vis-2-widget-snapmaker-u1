@@ -2,9 +2,11 @@
 
 [English](../../README.md)
 
-Beta 0.0.15 für VIS 2 mit Druckerübersicht, Kameras und Spoolman.
+Beta 0.0.16 für VIS 2 mit Druckerübersicht, Kameras und Spoolman.
 
 [Snapmaker U1 – Herstellerinformationen](https://www.snapmaker.com/en/snapmaker-u1)
+
+> **Sicherheitshinweis:** Manuelle X/Y/Z-Fahrten und Referenzfahrten (einschließlich Home All) wurden entfernt. Beim Test konnte das Druckbett bei einer manuellen Z-Fahrt am Druckkopf anschlagen. Gemeldete Koordinaten und Verfahrgrenzen garantieren keinen sicheren Abstand. Den Hauptadapter auf v0.0.16 oder neuer aktualisieren, damit auch alte ioBroker-Achsbefehle nicht mehr ausgeführt werden. Druckvorschau, Pause und Fortsetzen bleiben verfügbar.
 
 ## Druckvorschau
 
@@ -17,8 +19,6 @@ In Aura für den Vollbild-Knopf **Klick auf die Komponente → Komponente** wäh
 **Snapmaker U1 Drucksteuerung** sendet nach Bestätigung nur Pause oder Fortsetzen über den Hauptadapter. Erforderlich sind Snapmaker U1 ab 0.0.15, ausdrücklich gewählter PAXX12-Modus und Schreibrechte für die jeweiligen Druckauftrags-Datenpunkte. Nur die zum aktuellen Auftrag passende Aktion ist verfügbar. Die Kachel zeigt Erfolg erst nach Rückmeldung des Druckers. Wenn die Bestätigung ausbleibt, vor einem erneuten Versuch den Drucker prüfen. Im Editor werden keine Befehle gesendet.
 
 In Aura für die Bedienung **Klick auf die Komponente → Komponente** wählen.
-
-Manuelle X/Y/Z-Fahrten und Referenzfahrten (einschließlich Home All) sind über ioBroker nicht verfügbar. Beim Test konnte das Druckbett bei einer manuellen Z-Fahrt am Druckkopf anschlagen. Gemeldete Koordinaten und Verfahrgrenzen garantieren keinen sicheren Abstand. Deshalb wurden diese Befehle entfernt. Pause und Fortsetzen bleiben verfügbar.
 
 ## Temperaturverlauf
 
