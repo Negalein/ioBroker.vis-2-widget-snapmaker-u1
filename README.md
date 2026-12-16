@@ -18,9 +18,7 @@ In Aura, set **Click on component** to **Component** to pass fullscreen clicks t
 
 In Aura, set **Click on component** to **Component** to pass button clicks through.
 
-The **Axes** tab requires the matching main-adapter test build. It offers 1, 10 and 100 mm (starts at 1 mm) and Home All. The adapter checks idle state, homing, position and limits; it rechecks them before moving. Home All and 100 mm movements require a second click.
-
-Z jogging and Home All remain disabled in this test build.
+Manual X/Y/Z movements and homing (including Home All) are not available through ioBroker. Testing revealed that a manual Z move can bring the bed into contact with the toolhead. Reported coordinates and axis limits do not establish safe physical clearance, so we removed these controls rather than relying on them. Pause and Resume remain available.
 
 ## Temperature history
 
