@@ -2,7 +2,7 @@
 
 [Deutsch](doc/de/README.md)
 
-Beta 0.0.16 for VIS 2. Printer overview, cameras and Spoolman are included.
+Beta 0.0.17 for VIS 2. Printer overview, cameras and Spoolman are included.
 
 [Snapmaker U1 product information](https://www.snapmaker.com/en/snapmaker-u1)
 
@@ -10,7 +10,7 @@ Beta 0.0.16 for VIS 2. Printer overview, cameras and Spoolman are included.
 
 ## Print history
 
-**Snapmaker U1 Print History** is a read-only list of up to ten recent Moonraker print jobs, with results, duration and thumbnails where available. Select a Snapmaker U1 instance with print history support in the main adapter. Moonraker must make its history available. No history is shown when the printer disconnects.
+**Snapmaker U1 Print History** is a read-only list of up to ten recent Moonraker print jobs, with results, duration and thumbnails where available. Requires Snapmaker U1 adapter 0.0.17 or newer and its `printer.history.jobs` state. Moonraker must make its history available. No history is shown when the printer disconnects.
 
 ## Print preview
 
@@ -77,6 +77,10 @@ For releases, add English changes under `WORK IN PROGRESS`, update the German RE
 ## Changelog
 
 ### **WORK IN PROGRESS**
+
+### 0.0.17 (2026-12-16)
+
+- Add read-only history for up to ten recent Moonraker print jobs, with results, duration and optional previews.
 
 ### 0.0.16 (2026-12-16)
 

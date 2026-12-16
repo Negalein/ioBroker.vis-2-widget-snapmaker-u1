@@ -2,7 +2,7 @@
 
 [English](../../README.md)
 
-Beta 0.0.16 für VIS 2 mit Druckerübersicht, Kameras und Spoolman.
+Beta 0.0.17 für VIS 2 mit Druckerübersicht, Kameras und Spoolman.
 
 [Snapmaker U1 – Herstellerinformationen](https://www.snapmaker.com/en/snapmaker-u1)
 
@@ -10,7 +10,7 @@ Beta 0.0.16 für VIS 2 mit Druckerübersicht, Kameras und Spoolman.
 
 ## Druckhistorie
 
-**Snapmaker U1 Druckhistorie** zeigt bis zu zehn letzte Moonraker-Druckaufträge mit Ergebnis, Dauer und, falls vorhanden, Vorschaubild. Eine Snapmaker-U1-Instanz mit Unterstützung für Druckhistorie im Hauptadapter auswählen. Moonraker muss die Historie bereitstellen. Bei Verbindungsverlust blendet das Widget alte Einträge aus. Es sendet keine Druckerbefehle.
+**Snapmaker U1 Druckhistorie** zeigt bis zu zehn letzte Moonraker-Druckaufträge mit Ergebnis, Dauer und, falls vorhanden, Vorschaubild. Benötigt den Snapmaker-U1-Hauptadapter ab 0.0.17 und dessen Datenpunkt `printer.history.jobs`. Moonraker muss die Historie bereitstellen. Bei Verbindungsverlust blendet das Widget alte Einträge aus. Es sendet keine Druckerbefehle.
 
 ## Druckvorschau
 
