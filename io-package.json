@@ -200,6 +200,7 @@
       "webcomponents/compact.json",
       "webcomponents/camera.json",
       "webcomponents/temperature.json",
+      "webcomponents/preview.json",
       "webcomponents/control.json"
     ],
     "keywords": [
