@@ -30,3 +30,7 @@ if (!customElements.get('snapmaker-u1-vis2-control')) customElements.define('sna
 import { PreviewElement } from './preview-element.js';
 class Vis2PreviewElement extends PreviewElement {}
 if (!customElements.get('snapmaker-u1-vis2-preview')) customElements.define('snapmaker-u1-vis2-preview', Vis2PreviewElement);
+
+import { HistoryElement } from './history-element.js';
+class Vis2HistoryElement extends HistoryElement {}
+if (!customElements.get('snapmaker-u1-vis2-history')) customElements.define('snapmaker-u1-vis2-history', Vis2HistoryElement);

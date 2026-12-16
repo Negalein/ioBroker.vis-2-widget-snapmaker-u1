@@ -214,7 +214,8 @@
       "webcomponents/camera.json",
       "webcomponents/temperature.json",
       "webcomponents/preview.json",
-      "webcomponents/control.json"
+      "webcomponents/control.json",
+      "webcomponents/history.json"
     ],
     "keywords": [
       "visualization",

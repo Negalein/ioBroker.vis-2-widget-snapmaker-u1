@@ -8,6 +8,10 @@ Beta 0.0.16 für VIS 2 mit Druckerübersicht, Kameras und Spoolman.
 
 > **Sicherheitshinweis:** Manuelle X/Y/Z-Fahrten und Referenzfahrten (einschließlich Home All) wurden entfernt. Beim Test konnte das Druckbett bei einer manuellen Z-Fahrt am Druckkopf anschlagen. Gemeldete Koordinaten und Verfahrgrenzen garantieren keinen sicheren Abstand. Den Hauptadapter auf v0.0.16 oder neuer aktualisieren, damit auch alte ioBroker-Achsbefehle nicht mehr ausgeführt werden. Druckvorschau, Pause und Fortsetzen bleiben verfügbar.
 
+## Druckhistorie
+
+**Snapmaker U1 Druckhistorie** zeigt bis zu zehn letzte Moonraker-Druckaufträge mit Ergebnis, Dauer und, falls vorhanden, Vorschaubild. Eine Snapmaker-U1-Instanz mit Unterstützung für Druckhistorie im Hauptadapter auswählen. Moonraker muss die Historie bereitstellen. Bei Verbindungsverlust blendet das Widget alte Einträge aus. Es sendet keine Druckerbefehle.
+
 ## Druckvorschau
 
 **Snapmaker U1 Druckvorschau** zeigt das eingebettete Vorschaubild der aktuellen Druckdatei aus der gewählten Snapmaker-U1-Instanz. Eine Kamera oder die Drucker-GUI wird nicht benötigt. Die Druckvorschau muss im Hauptadapter aktiviert sein. Die Datei braucht ein eingebettetes Vorschaubild, und das Anzeigegerät muss die Bild-URL erreichen können. Die Kachel ist schreibgeschützt und unterstützt Vollbild.

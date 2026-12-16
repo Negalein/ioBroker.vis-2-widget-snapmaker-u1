@@ -1,0 +1,33 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { JSDOM } from 'jsdom';
+
+test('VIS 2 / Aura history registration, display, safe images and disconnect', async () => {
+    const read=path=>readFile(new URL(path,import.meta.url),'utf8').then(JSON.parse);
+    const manifest=await read('../admin/webcomponents/history.json');
+    const config=await read('../io-package.json');
+    assert.ok(config.common.webComponents.includes('webcomponents/history.json'));
+    const {window}=new JSDOM('<!doctype html><body></body>');
+    Object.assign(globalThis,{document:window.document,HTMLElement:window.HTMLElement,customElements:window.customElements});
+    await import('../admin/webcomponents/entry.js');
+    const widget=document.createElement(manifest.tag);
+    const i='snapmaker-u1.1';
+    let handler;
+    const socket={systemLang:'de', subscribeState(ids,h) { assert.deepEqual(ids,[i+'.info.connection',i+'.printer.history.jobs']); handler=h; }, getState:async id=>({val:id.endsWith('connection')?true:'[]'}), unsubscribeState() {}};
+    widget.socket=socket;
+    widget.settings={instance:i};
+    document.body.append(widget);
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.match(widget.shadowRoot.textContent,/Noch keine Drucke/);
+    handler(i+'.printer.history.jobs',{val:JSON.stringify([{id:'1',filename:'<script>test.gcode',status:'completed',durationSeconds:3660,previewUrl:'javascript:alert(1)'},{id:'2',filename:'part.gcode',status:'error',durationSeconds:30,previewUrl:'https://printer.example/part.png'}])});
+    assert.equal(widget.shadowRoot.querySelector('strong').textContent,'<script>test.gcode');
+    assert.match(widget.shadowRoot.textContent,/Abgeschlossen · 1h 01m/);
+    assert.match(widget.shadowRoot.textContent,/Fehler · 30 s/);
+    assert.equal(widget.shadowRoot.querySelectorAll('img').length,1);
+    assert.equal(widget.shadowRoot.querySelectorAll('script').length,0);
+    handler(i+'.info.connection',{val:false});
+    assert.match(widget.shadowRoot.textContent,/Drucker nicht verbunden/);
+    assert.equal(widget.shadowRoot.querySelector('li'),null);
+    widget.remove();
+});
