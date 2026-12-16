@@ -18,6 +18,8 @@ In Aura für den Vollbild-Knopf **Klick auf die Komponente → Komponente** wäh
 
 In Aura für die Bedienung **Klick auf die Komponente → Komponente** wählen.
 
+Der Reiter **Achsen** benötigt den passenden Teststand des Hauptadapters. Er bietet 1, 10 und 100 mm (Start bei 1 mm) und Home All. Der Hauptadapter prüft Druckstatus, Referenzierung, Position und Achsgrenzen vor jeder Bewegung. Home All und 100-mm-Bewegungen erfordern eine Bestätigung.
+
 ## Temperaturverlauf
 
 **Snapmaker U1 Temperaturverlauf** zeigt Live-Kurven für vier Düsen, Druckbett und Einhausung, sofern die gewählte Instanz diese Temperaturen liefert. Der Zeitraum ist von 5 bis 60 Minuten einstellbar (Standard: 30 Minuten). Die Kachel erfasst alle 10 Sekunden einen Messpunkt und speichert nur in der geöffneten Ansicht. Bei Verbindungsunterbrechungen bleibt eine Lücke. Nach dem Öffnen oder Neuladen beginnt die Aufzeichnung neu. History, SQL oder InfluxDB sind nicht erforderlich. Die Kachel steuert keine Heizung. Unter Darstellung lässt sich die Farbe jeder Kurve samt Legendenstrich separat einstellen. Ohne eigene Farbe gilt die Standardfarbe des Grunddesigns.
