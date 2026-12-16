@@ -58,7 +58,7 @@ export class HistoryElement extends OverviewElement {
                     row.append(image);
                 }
                 const detail = element('div');
-                const status = String(job.status || '').toLowerCase();
+                const status = typeof job.status === 'string' ? job.status.toLowerCase() : '';
                 const key = ({complete:'completed',canceled:'cancelled',failed:'error'})[status] || status;
                 const known = ['completed','cancelled','error','interrupted','in_progress'].includes(key);
                 const elapsed = Number.isFinite(job.durationSeconds) && job.durationSeconds >= 0 && job.durationSeconds < 60
