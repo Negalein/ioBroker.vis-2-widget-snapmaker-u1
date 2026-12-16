@@ -272,6 +272,180 @@
           "zh-cn": "留空时使用基础主题"
         }
       },
+      "tool1Color": {
+        "type": "color",
+        "label": {
+          "en": "Nozzle 1",
+          "de": "Düse 1",
+          "ru": "Сопло 1",
+          "pt": "Bico 1",
+          "nl": "Mondstuk 1",
+          "fr": "Buse 1",
+          "it": "Ugello 1",
+          "es": "Boquilla 1",
+          "pl": "Dysza 1",
+          "uk": "Сопло 1",
+          "zh-cn": "喷嘴 1"
+        },
+        "help": {
+          "en": "Empty uses the base theme",
+          "de": "Leer verwendet das Grunddesign",
+          "ru": "Если пусто, используется базовая тема",
+          "pt": "Em branco, usa o tema básico",
+          "nl": "Leeg gebruikt het basisthema",
+          "fr": "Vide : utilise le thème de base",
+          "it": "Se vuoto, usa il tema di base",
+          "es": "Vacío utiliza el tema base",
+          "pl": "Puste pole używa motywu bazowego",
+          "uk": "Якщо порожньо, використовується основна тема",
+          "zh-cn": "留空时使用基础主题"
+        }
+      },
+      "tool2Color": {
+        "type": "color",
+        "label": {
+          "en": "Nozzle 2",
+          "de": "Düse 2",
+          "ru": "Сопло 2",
+          "pt": "Bico 2",
+          "nl": "Mondstuk 2",
+          "fr": "Buse 2",
+          "it": "Ugello 2",
+          "es": "Boquilla 2",
+          "pl": "Dysza 2",
+          "uk": "Сопло 2",
+          "zh-cn": "喷嘴 2"
+        },
+        "help": {
+          "en": "Empty uses the base theme",
+          "de": "Leer verwendet das Grunddesign",
+          "ru": "Если пусто, используется базовая тема",
+          "pt": "Em branco, usa o tema básico",
+          "nl": "Leeg gebruikt het basisthema",
+          "fr": "Vide : utilise le thème de base",
+          "it": "Se vuoto, usa il tema di base",
+          "es": "Vacío utiliza el tema base",
+          "pl": "Puste pole używa motywu bazowego",
+          "uk": "Якщо порожньо, використовується основна тема",
+          "zh-cn": "留空时使用基础主题"
+        }
+      },
+      "tool3Color": {
+        "type": "color",
+        "label": {
+          "en": "Nozzle 3",
+          "de": "Düse 3",
+          "ru": "Сопло 3",
+          "pt": "Bico 3",
+          "nl": "Mondstuk 3",
+          "fr": "Buse 3",
+          "it": "Ugello 3",
+          "es": "Boquilla 3",
+          "pl": "Dysza 3",
+          "uk": "Сопло 3",
+          "zh-cn": "喷嘴 3"
+        },
+        "help": {
+          "en": "Empty uses the base theme",
+          "de": "Leer verwendet das Grunddesign",
+          "ru": "Если пусто, используется базовая тема",
+          "pt": "Em branco, usa o tema básico",
+          "nl": "Leeg gebruikt het basisthema",
+          "fr": "Vide : utilise le thème de base",
+          "it": "Se vuoto, usa il tema di base",
+          "es": "Vacío utiliza el tema base",
+          "pl": "Puste pole używa motywu bazowego",
+          "uk": "Якщо порожньо, використовується основна тема",
+          "zh-cn": "留空时使用基础主题"
+        }
+      },
+      "tool4Color": {
+        "type": "color",
+        "label": {
+          "en": "Nozzle 4",
+          "de": "Düse 4",
+          "ru": "Сопло 4",
+          "pt": "Bico 4",
+          "nl": "Mondstuk 4",
+          "fr": "Buse 4",
+          "it": "Ugello 4",
+          "es": "Boquilla 4",
+          "pl": "Dysza 4",
+          "uk": "Сопло 4",
+          "zh-cn": "喷嘴 4"
+        },
+        "help": {
+          "en": "Empty uses the base theme",
+          "de": "Leer verwendet das Grunddesign",
+          "ru": "Если пусто, используется базовая тема",
+          "pt": "Em branco, usa o tema básico",
+          "nl": "Leeg gebruikt het basisthema",
+          "fr": "Vide : utilise le thème de base",
+          "it": "Se vuoto, usa il tema di base",
+          "es": "Vacío utiliza el tema base",
+          "pl": "Puste pole używa motywu bazowego",
+          "uk": "Якщо порожньо, використовується основна тема",
+          "zh-cn": "留空时使用基础主题"
+        }
+      },
+      "bedColor": {
+        "type": "color",
+        "label": {
+          "en": "Print bed",
+          "de": "Druckbett",
+          "ru": "Стол",
+          "pt": "Mesa",
+          "nl": "Printbed",
+          "fr": "Plateau",
+          "it": "Piano di stampa",
+          "es": "Cama de impresión",
+          "pl": "Stół",
+          "uk": "Стіл",
+          "zh-cn": "热床"
+        },
+        "help": {
+          "en": "Empty uses the base theme",
+          "de": "Leer verwendet das Grunddesign",
+          "ru": "Если пусто, используется базовая тема",
+          "pt": "Em branco, usa o tema básico",
+          "nl": "Leeg gebruikt het basisthema",
+          "fr": "Vide : utilise le thème de base",
+          "it": "Se vuoto, usa il tema di base",
+          "es": "Vacío utiliza el tema base",
+          "pl": "Puste pole używa motywu bazowego",
+          "uk": "Якщо порожньо, використовується основна тема",
+          "zh-cn": "留空时使用基础主题"
+        }
+      },
+      "chamberColor": {
+        "type": "color",
+        "label": {
+          "en": "Enclosure",
+          "de": "Einhausung",
+          "ru": "Камера",
+          "pt": "Câmara",
+          "nl": "Behuizing",
+          "fr": "Enceinte",
+          "it": "Camera",
+          "es": "Cámara",
+          "pl": "Komora",
+          "uk": "Камера",
+          "zh-cn": "腔体"
+        },
+        "help": {
+          "en": "Empty uses the base theme",
+          "de": "Leer verwendet das Grunddesign",
+          "ru": "Если пусто, используется базовая тема",
+          "pt": "Em branco, usa o tema básico",
+          "nl": "Leeg gebruikt het basisthema",
+          "fr": "Vide : utilise le thème de base",
+          "it": "Se vuoto, usa il tema di base",
+          "es": "Vacío utiliza el tema base",
+          "pl": "Puste pole używa motywu bazowego",
+          "uk": "Якщо порожньо, використовується основна тема",
+          "zh-cn": "留空时使用基础主题"
+        }
+      },
       "fontPreset": {
         "type": "select",
         "default": "default",
