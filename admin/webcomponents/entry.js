@@ -22,3 +22,7 @@ if (!customElements.get('snapmaker-u1-vis2-camera')) customElements.define('snap
 import { TemperatureElement } from './temperature-element.js';
 class Vis2TemperatureElement extends TemperatureElement {}
 if (!customElements.get('snapmaker-u1-vis2-temperature')) customElements.define('snapmaker-u1-vis2-temperature', Vis2TemperatureElement);
+
+import { ControlElement } from './control-element.js';
+class Vis2ControlElement extends ControlElement {}
+if (!customElements.get('snapmaker-u1-vis2-control')) customElements.define('snapmaker-u1-vis2-control', Vis2ControlElement);
