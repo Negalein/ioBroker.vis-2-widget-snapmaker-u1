@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "vis-2-widget-snapmaker-u1",
-    "version": "0.0.17",
+    "version": "0.0.18",
     "news": {
+      "0.0.18": {
+        "en": "Improve repository metadata and maintenance.",
+        "de": "Verbessert Repository-Metadaten und Wartung.",
+        "ru": "Улучшены метаданные репозитория и сопровождение.",
+        "pt": "Melhora os metadados do repositório e a manutenção.",
+        "nl": "Verbetert repositorymetadata en onderhoud.",
+        "fr": "Améliore les métadonnées du dépôt et la maintenance.",
+        "it": "Migliora i metadati del repository e la manutenzione.",
+        "es": "Mejora los metadatos del repositorio y el mantenimiento.",
+        "pl": "Ulepsza metadane repozytorium i utrzymanie.",
+        "uk": "Покращено метадані репозиторію та супровід.",
+        "zh-cn": "改进仓库元数据和维护工作。"
+      },
       "0.0.17": {
         "en": "Add read-only history for up to ten recent Moonraker print jobs, with results, duration and optional previews.",
         "de": "Schreibgeschützte Historie für bis zu zehn Moonraker-Drucke mit Ergebnis, Dauer und optionalem Vorschaubild.",
@@ -80,19 +93,6 @@
         "pl": "Przetłumaczono ustawienia widżetów na wszystkie języki ioBroker.",
         "uk": "Перекладено налаштування віджетів усіма мовами ioBroker.",
         "zh-cn": "将组件设置翻译为所有 ioBroker 语言。"
-      },
-      "0.0.11": {
-        "en": "Update release tooling and Dependabot configuration.",
-        "de": "Release-Werkzeuge und Dependabot-Konfiguration aktualisieren.",
-        "ru": "Обновлены инструменты выпуска и конфигурация Dependabot.",
-        "pt": "Atualizar as ferramentas de lançamento e a configuração do Dependabot.",
-        "nl": "Releasehulpmiddelen en Dependabot-configuratie bijwerken.",
-        "fr": "Mettre à jour les outils de publication et la configuration de Dependabot.",
-        "it": "Aggiornare gli strumenti di rilascio e la configurazione di Dependabot.",
-        "es": "Actualizar las herramientas de publicación y la configuración de Dependabot.",
-        "pl": "Zaktualizowano narzędzia wydania i konfigurację Dependabot.",
-        "uk": "Оновлено інструменти випуску та конфігурацію Dependabot.",
-        "zh-cn": "更新发布工具和 Dependabot 配置。"
       }
     },
     "titleLang": {
