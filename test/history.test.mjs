@@ -6,6 +6,8 @@ import { JSDOM } from 'jsdom';
 test('VIS 2 / Aura history registration, display, safe images and disconnect', async () => {
     const read=path=>readFile(new URL(path,import.meta.url),'utf8').then(JSON.parse);
     const manifest=await read('../admin/webcomponents/history.json');
+    assert.equal(manifest.settings.items.cardColor.type, 'color');
+    assert.equal(manifest.settings.items.cardColor.label.de, 'Karten-Hintergrund');
     const config=await read('../io-package.json');
     assert.ok(config.common.webComponents.includes('webcomponents/history.json'));
     const {window}=new JSDOM('<!doctype html><body></body>');

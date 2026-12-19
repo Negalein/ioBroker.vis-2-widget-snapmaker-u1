@@ -182,6 +182,35 @@
           "zh-cn": "留空时使用基础主题"
         }
       },
+      "cardColor": {
+        "type": "color",
+        "label": {
+          "en": "Button background",
+          "de": "Schaltflächen-Hintergrund",
+          "ru": "Фон кнопок",
+          "pt": "Fundo dos botões",
+          "nl": "Knopachtergrond",
+          "fr": "Fond des boutons",
+          "it": "Sfondo dei pulsanti",
+          "es": "Fondo de los botones",
+          "pl": "Tło przycisków",
+          "uk": "Фон кнопок",
+          "zh-cn": "按钮背景"
+        },
+        "help": {
+          "en": "Empty uses the base theme",
+          "de": "Leer verwendet das Grunddesign",
+          "ru": "Если пусто, используется базовая тема",
+          "pt": "Em branco, usa o tema básico",
+          "nl": "Leeg gebruikt het basisthema",
+          "fr": "Vide : utilise le thème de base",
+          "it": "Se vuoto, usa il tema di base",
+          "es": "Vacío utiliza el tema base",
+          "pl": "Puste pole używa motywu bazowego",
+          "uk": "Якщо порожньо, використовується основна тема",
+          "zh-cn": "留空时使用基础主题"
+        }
+      },
       "textColor": {
         "type": "color",
         "label": {

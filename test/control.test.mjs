@@ -13,6 +13,12 @@ const tag = `snapmaker-u1-vis${vis2 ? 2 : 1}-control`;
 const tick = () => new Promise(resolve => setImmediate(resolve));
 const first = 'snapmaker-u1.0';
 
+test('the editor exposes the control button background color', async () => {
+    const manifest = JSON.parse(await read('../admin/webcomponents/control.json'));
+    assert.equal(manifest.settings.items.cardColor.type, 'color');
+    assert.equal(manifest.settings.items.cardColor.label.de, 'Schaltflächen-Hintergrund');
+});
+
 async function fixture() {
     const data = {
         'info.connection':true,'printer.info.ready':true,'printer.job.state':'printing',

@@ -165,6 +165,35 @@
           "zh-cn": "留空时使用基础主题"
         }
       },
+      "cardColor": {
+        "type": "color",
+        "label": {
+          "en": "Card background",
+          "de": "Karten-Hintergrund",
+          "ru": "Фон карточки",
+          "pt": "Fundo do cartão",
+          "nl": "Kaartachtergrond",
+          "fr": "Fond de la carte",
+          "it": "Sfondo della scheda",
+          "es": "Fondo de la tarjeta",
+          "pl": "Tło karty",
+          "uk": "Фон картки",
+          "zh-cn": "卡片背景"
+        },
+        "help": {
+          "en": "Empty uses the base theme",
+          "de": "Leer verwendet das Grunddesign",
+          "ru": "Если пусто, используется базовая тема",
+          "pt": "Em branco, usa o tema básico",
+          "nl": "Leeg gebruikt het basisthema",
+          "fr": "Vide : utilise le thème de base",
+          "it": "Se vuoto, usa il tema di base",
+          "es": "Vacío utiliza el tema base",
+          "pl": "Puste pole używa motywu bazowego",
+          "uk": "Якщо порожньо, використовується основна тема",
+          "zh-cn": "留空时使用基础主题"
+        }
+      },
       "textColor": {
         "type": "color",
         "label": {
