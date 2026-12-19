@@ -20,9 +20,13 @@ In Aura, set **Click on component** to **Component** to pass fullscreen clicks t
 
 ## Pause and resume
 
-**Snapmaker U1 Print Controls** sends only Pause or Resume, after an explicit confirmation, through the main adapter. Requires Snapmaker U1 adapter 0.0.15 or newer, explicit PAXX12 mode and permission to write the corresponding job states. Only the matching action for the current job is available. The widget shows success only after the printer state changes; if there is no confirmation, verify the printer before retrying. No commands are sent in edit mode.
+**Snapmaker U1 Print Controls** sends Pause or Resume after an explicit confirmation through the main adapter. Requires Snapmaker U1 adapter 0.0.15 or newer, explicit PAXX12 mode and permission to write the corresponding job states. Only the matching action for the current job is available. The widget shows success only after the printer state changes; if there is no confirmation, verify the printer before retrying. No commands are sent in edit mode.
 
 In Aura, set **Click on component** to **Component** to pass button clicks through.
+
+## Chamber light
+
+The Print Controls widget offers a light button when the main adapter supports chamber lighting and the selected PAXX12 printer reports `led cavity_led`. The button is disabled if the printer or status is unavailable and in edit mode. It displays the printer-reported state; a request is confirmed only when that state changes. The physical light function still requires a live test.
 
 ## Temperature history
 
@@ -79,6 +83,8 @@ For releases, add English changes under `WORK IN PROGRESS`, update the German RE
 ## Changelog
 
 ### **WORK IN PROGRESS**
+
+- Add optional chamber light control using the main adapter’s detected, confirmed light state.
 
 - Add adjustable spool size, improve the low-fill spool shape and allow hiding control titles.
 
