@@ -16,7 +16,7 @@ test('VIS 2 / Aura history registration, display, safe images and disconnect', a
     let handler;
     const socket={systemLang:'de', subscribeState(ids,h) { assert.deepEqual(ids,[`${i}.info.connection`,`${i}.printer.history.jobs`]); handler=h; }, getState:async id=>({val:id.endsWith('connection')?true:'[]'}), unsubscribeState() {}};
     widget.socket=socket;
-    widget.settings={instance:i};
+    widget.settings={instance:i,cardColor:'#123456'};
     document.body.append(widget);
     await new Promise(resolve=>setImmediate(resolve));
     assert.match(widget.shadowRoot.textContent,/Noch keine Drucke/);
@@ -25,6 +25,8 @@ test('VIS 2 / Aura history registration, display, safe images and disconnect', a
     assert.match(widget.shadowRoot.textContent,/Abgeschlossen · 1h 01m/);
     assert.match(widget.shadowRoot.textContent,/Fehler · 30 s/);
     assert.equal(widget.shadowRoot.querySelectorAll('img').length,1);
+    assert.equal(widget.style.getPropertyValue('--u1-card-color'),'rgb(18, 52, 86)');
+    assert.match(widget.shadowRoot.querySelector('style').textContent,/--card:var\(--u1-card-color,/);
     assert.equal(widget.shadowRoot.querySelectorAll('script').length,0);
     handler(`${i}.info.connection`,{val:false});
     assert.match(widget.shadowRoot.textContent,/Drucker nicht verbunden/);

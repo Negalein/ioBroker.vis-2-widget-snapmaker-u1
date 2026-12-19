@@ -53,6 +53,23 @@
           "zh-cn": "Snapmaker U1 实例"
         }
       },
+      "hideInfo": {
+        "type": "checkbox",
+        "default": false,
+        "label": {
+          "en": "Hide title and job details",
+          "de": "Titel und Auftragsdetails ausblenden",
+          "ru": "Скрыть заголовок и сведения о задании",
+          "pt": "Ocultar título e detalhes do trabalho",
+          "nl": "Titel en taakdetails verbergen",
+          "fr": "Masquer le titre et les détails",
+          "it": "Nascondi titolo e dettagli",
+          "es": "Ocultar título y detalles",
+          "pl": "Ukryj tytuł i szczegóły zadania",
+          "uk": "Приховати назву та відомості",
+          "zh-cn": "隐藏标题和任务详情"
+        }
+      },
       "appearance": {
         "type": "header",
         "text": {
