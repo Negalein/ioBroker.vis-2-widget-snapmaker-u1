@@ -20,7 +20,7 @@ In Aura für den Vollbild-Knopf **Klick auf die Komponente → Komponente** wäh
 
 ## Pause und Fortsetzen
 
-**Snapmaker U1 Drucksteuerung** sendet nach Bestätigung nur Pause oder Fortsetzen über den Hauptadapter. Erforderlich sind Snapmaker U1 ab 0.0.15, ausdrücklich gewählter PAXX12-Modus und Schreibrechte für die jeweiligen Druckauftrags-Datenpunkte. Nur die zum aktuellen Auftrag passende Aktion ist verfügbar. Die Kachel zeigt Erfolg erst nach Rückmeldung des Druckers. Wenn die Bestätigung ausbleibt, vor einem erneuten Versuch den Drucker prüfen. Im Editor werden keine Befehle gesendet.
+**Snapmaker U1 Drucksteuerung** sendet nach Bestätigung Pause oder Fortsetzen über den Hauptadapter. Erforderlich sind Snapmaker U1 ab 0.0.15, ausdrücklich gewählter PAXX12-Modus und Schreibrechte für die jeweiligen Druckauftrags-Datenpunkte. Nur die zum aktuellen Auftrag passende Aktion ist verfügbar. Die Kachel zeigt Erfolg erst nach Rückmeldung des Druckers. Wenn die Bestätigung ausbleibt, vor einem erneuten Versuch den Drucker prüfen. Im Editor werden keine Befehle gesendet.
 
 In Aura für die Bedienung **Klick auf die Komponente → Komponente** wählen.
 
@@ -34,6 +34,8 @@ In Aura für die Bedienung **Klick auf die Komponente → Komponente** wählen.
 
 In Aura: Unter **Klick auf die Komponente** den Wert **Komponente** wählen, damit der Vollbild-Knopf reagiert.
 
+Wähle in der Einzelkamera die zugehörige Snapmaker-U1-Instanz. Bestehende Widgets ohne Auswahl verwenden `snapmaker-u1.0`. Meldet der Adapter den Drucker als nicht erreichbar, erscheint anstelle der Kamerastreams ein Hinweis; nach Wiederverbindung werden sie neu geladen. Ein unbekannter Verbindungszustand blockiert den Stream nicht. Die Prüfung betrifft die Druckerverbindung; ein unabhängig ausgefallener Kameraserver lässt sich insbesondere bei fremden iframe-Seiten nicht zuverlässig erkennen.
+
 ## Kompakte Statuskachel
 
 **Snapmaker U1 Kompaktstatus** zeigt Druckstatus, Dateiname, Fortschritt und Restzeit auf kleiner Fläche. Die Kachel aktualisiert sich automatisch und bleibt schreibgeschützt. Bei fehlender Verbindung werden keine alten Druckwerte angezeigt. Die Kachel kann unabhängig von Druckvorschau und Kameras platziert werden.
@@ -42,7 +44,7 @@ In Aura ist die Kachel in **Web-Komponenten** zu finden. Falls beim separaten Me
 
 ## Voraussetzungen
 
-VIS 2.20.8 oder neuer, js-controller 7.2.5 und Snapmaker-U1-Adapter 0.0.14; Spoolman muss im Hauptadapter eingerichtet sein. Das Widget liest nur native Zustände und schreibt keine Daten. Ein Browser mit ES-Modulen und Web Components ist erforderlich. Version 0.0.8 wurde mit VIS 2.20.8 auf einem ioBroker-Testsystem geprüft.
+VIS 2.20.8 oder neuer, js-controller 7.2.5 und Snapmaker-U1-Adapter 0.0.14; Spoolman muss im Hauptadapter eingerichtet sein. Die Anzeigewidgets lesen native Zustände; die Drucksteuerung kann Druck und Beleuchtung steuern. Ein Browser mit ES-Modulen und Web Components ist erforderlich. Version 0.0.8 wurde mit VIS 2.20.8 auf einem ioBroker-Testsystem geprüft.
 
 ## Testinstallation
 
@@ -67,3 +69,9 @@ Jedes Widget besitzt eigene Einstellungen: automatisches, helles oder dunkles Gr
 ## Migration vom Testadapter
 
 Das bisherige Testpaket hieß `iobroker.vis-2-snapmaker-u1`; dieses Paket heißt `iobroker.vis-2-widget-snapmaker-u1`. Vor der Migration alle betroffenen VIS-Projekte exportieren. Das neue Paket installieren, anschließend den alten Testadapter entfernen und den VIS-Editor neu laden. Beide Pakete registrieren dieselben Komponenten-Tags, sodass VIS bei gleichzeitiger Installation möglicherweise nur die alten Widgets lädt. Nach dem Entfernen bestehende Ansichten, Einstellungen und Live-Daten prüfen. Die Komponenten-Tags bleiben gleich; die Projektsicherungen bis zum Abschluss der Prüfung aufbewahren.
+
+Die Spulengröße kann zwischen 40 und 240 Pixeln eingestellt werden. In der Drucksteuerung lässt sich der normale Statustext ausblenden; Titel, Bestätigungen, Fehlermeldungen und der Sicherheitshinweis im Editor bleiben sichtbar.
+
+## Druckraumbeleuchtung
+
+Die Drucksteuerung bietet eine Lichttaste, wenn der Hauptadapter die Beleuchtung unterstützt und der gewählte PAXX12-Drucker `led cavity_led` meldet. Bei fehlendem Status, fehlender Verbindung und im Editor ist die Taste deaktiviert. Der Zustand wird erst nach Rückmeldung des Druckers angezeigt. Der veröffentlichte Hauptadapter v0.0.18 stellt die benötigten `printer.light.*`-Datenpunkte noch nicht bereit; für die Lichtsteuerung ist eine Hauptadapter-Version mit diesen Datenpunkten erforderlich.

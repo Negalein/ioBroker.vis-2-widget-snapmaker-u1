@@ -13,6 +13,12 @@ const tag = `snapmaker-u1-vis${vis2 ? 2 : 1}-control`;
 const tick = () => new Promise(resolve => setImmediate(resolve));
 const first = 'snapmaker-u1.0';
 
+test('the editor exposes the control button background color', async () => {
+    const manifest = JSON.parse(await read('../admin/webcomponents/control.json'));
+    assert.equal(manifest.settings.items.cardColor.type, 'color');
+    assert.equal(manifest.settings.items.cardColor.label.de, 'Schaltflächen-Hintergrund');
+});
+
 async function fixture() {
     const data = {
         'info.connection':true,'printer.info.ready':true,'printer.job.state':'printing',
@@ -106,6 +112,112 @@ test('a write failure does not report successful printer control', async t => {
     c.confirm.click();
     await tick();
     assert.match(c.status(),/konnte nicht.*gesendet/);
+});
+
+test('hiding details keeps confirmation and error messages visible', async t => {
+    const c=await fixture(); t.after(()=>c.widget.remove());
+    c.widget.settings={instance:first,hideInfo:true};
+    assert.equal(c.widget.shadowRoot.querySelector('strong').hidden,false);
+    assert.equal(c.widget.shadowRoot.querySelector('.job').hidden,false);
+    assert.equal(c.widget.shadowRoot.querySelector('.note').hidden,true);
+    c.pause.click();
+    assert.equal(c.widget.shadowRoot.querySelector('.note').hidden,false);
+    assert.match(c.status(),/Diesen Druck pausieren/);
+    c.cancel.click();
+    c.update('info.connection',false);
+    assert.equal(c.widget.shadowRoot.querySelector('.note').hidden,true);
+    assert.match(c.status(),/verbundenen/);
+    assert.deepEqual(c.calls,[]);
+});
+
+test('hiding status retains interrupted-command warnings when connection is lost', async t => {
+    const c=await fixture(); t.after(()=>c.widget.remove());
+    c.widget.settings={instance:first,hideInfo:true};
+    c.pause.click();
+    c.confirm.click();
+    c.update('info.connection',false);
+    assert.equal(c.widget.shadowRoot.querySelector('.note').hidden,false);
+    assert.match(c.status(),/Auftrag oder Verbindung geändert/);
+});
+
+test('hiding status keeps light feedback hidden and failures visible', async t => {
+    const c=await fixture(); t.after(()=>c.widget.remove());
+    c.widget.settings={instance:first,hideInfo:true};
+    c.update('printer.light.available',true);
+    c.update('printer.light.on',false);
+    c.update('printer.light.lastError','');
+    const light=c.widget.shadowRoot.querySelectorAll('button')[4], note=c.widget.shadowRoot.querySelector('.note');
+    light.click();
+    assert.match(c.status(),/Warte auf Rückmeldung/);
+    assert.equal(note.hidden,true);
+    c.update('printer.light.on',true);
+    assert.match(c.status(),/Licht eingeschaltet/);
+    assert.equal(note.hidden,true);
+    assert.equal(light.getAttribute('aria-pressed'),'true');
+    light.click();
+    c.update('printer.light.on',false);
+    assert.match(c.status(),/Licht ausgeschaltet/);
+    assert.equal(note.hidden,true);
+    light.click();
+    c.update('printer.light.lastError','Failed');
+    assert.match(c.status(),/fehlgeschlagen/);
+    assert.equal(note.hidden,false);
+});
+
+test('hiding status retains confirmation but hides normal job command feedback', async t => {
+    const c=await fixture(); t.after(()=>c.widget.remove());
+    c.widget.settings={instance:first,hideInfo:true};
+    const note=c.widget.shadowRoot.querySelector('.note');
+    c.pause.click();
+    assert.equal(note.hidden,false);
+    c.confirm.click();
+    assert.match(c.status(),/Warte auf Rückmeldung/);
+    assert.equal(note.hidden,true);
+    c.update('printer.job.paused',true);
+    c.update('printer.job.state','paused');
+    assert.match(c.status(),/Druck pausiert/);
+    assert.equal(note.hidden,true);
+});
+
+test('light uses a dedicated command and only reflects confirmed telemetry', async t => {
+    const c=await fixture(); t.after(()=>c.widget.remove());
+    const light = c.widget.shadowRoot.querySelectorAll('button')[4];
+    assert.equal(light.hidden,true);
+    c.update('printer.light.available',true);
+    c.update('printer.light.on',false);
+    c.update('printer.light.lastError','');
+    assert.equal(light.hidden,false);
+    assert.equal(light.getAttribute('aria-pressed'),'false');
+    light.click(); light.click();
+    assert.deepEqual(c.calls,[[`${first}.printer.light.set`,true]]);
+    assert.equal(light.getAttribute('aria-pressed'),'false');
+    assert.equal(light.disabled,true);
+    assert.match(c.status(),/Warte auf Rückmeldung/);
+    c.update('printer.light.on',true);
+    assert.equal(light.getAttribute('aria-pressed'),'true');
+    assert.equal(light.disabled,false);
+    light.click();
+    assert.deepEqual(c.calls.at(-1),[`${first}.printer.light.set`,false]);
+    c.update('printer.light.available',false);
+    c.update('printer.light.lastError','Printer did not confirm');
+    assert.match(c.status(),/fehlgeschlagen/);
+    assert.equal(light.disabled,true);
+});
+
+test('light is disabled in editor, offline and when status is unknown', async t => {
+    const c=await fixture(); t.after(()=>c.widget.remove());
+    const light = c.widget.shadowRoot.querySelectorAll('button')[4];
+    c.update('printer.light.available',true);
+    assert.equal(light.disabled,true);
+    c.update('printer.light.on',false);
+    c.widget.editMode=true;
+    light.click();
+    assert.equal(light.disabled,true);
+    c.widget.editMode=false;
+    c.update('info.connection',false);
+    light.click();
+    assert.equal(light.disabled,true);
+    assert.deepEqual(c.calls,[]);
 });
 
 test('dedicated native template or Web Component is registered', async () => {

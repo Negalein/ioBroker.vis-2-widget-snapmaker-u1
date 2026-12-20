@@ -6,6 +6,8 @@ import { JSDOM } from 'jsdom';
 test('VIS 2 / Aura history registration, display, safe images and disconnect', async () => {
     const read=path=>readFile(new URL(path,import.meta.url),'utf8').then(JSON.parse);
     const manifest=await read('../admin/webcomponents/history.json');
+    assert.equal(manifest.settings.items.cardColor.type, 'color');
+    assert.equal(manifest.settings.items.cardColor.label.de, 'Karten-Hintergrund');
     const config=await read('../io-package.json');
     assert.ok(config.common.webComponents.includes('webcomponents/history.json'));
     const {window}=new JSDOM('<!doctype html><body></body>');
@@ -16,7 +18,7 @@ test('VIS 2 / Aura history registration, display, safe images and disconnect', a
     let handler;
     const socket={systemLang:'de', subscribeState(ids,h) { assert.deepEqual(ids,[`${i}.info.connection`,`${i}.printer.history.jobs`]); handler=h; }, getState:async id=>({val:id.endsWith('connection')?true:'[]'}), unsubscribeState() {}};
     widget.socket=socket;
-    widget.settings={instance:i};
+    widget.settings={instance:i,cardColor:'#123456'};
     document.body.append(widget);
     await new Promise(resolve=>setImmediate(resolve));
     assert.match(widget.shadowRoot.textContent,/Noch keine Drucke/);
@@ -25,6 +27,8 @@ test('VIS 2 / Aura history registration, display, safe images and disconnect', a
     assert.match(widget.shadowRoot.textContent,/Abgeschlossen · 1h 01m/);
     assert.match(widget.shadowRoot.textContent,/Fehler · 30 s/);
     assert.equal(widget.shadowRoot.querySelectorAll('img').length,1);
+    assert.equal(widget.style.getPropertyValue('--u1-card-color'),'rgb(18, 52, 86)');
+    assert.match(widget.shadowRoot.querySelector('style').textContent,/--card:var\(--u1-card-color,/);
     assert.equal(widget.shadowRoot.querySelectorAll('script').length,0);
     handler(`${i}.info.connection`,{val:false});
     assert.match(widget.shadowRoot.textContent,/Drucker nicht verbunden/);

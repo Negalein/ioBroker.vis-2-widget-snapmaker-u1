@@ -53,6 +53,23 @@
           "zh-cn": "Snapmaker U1 实例"
         }
       },
+      "hideInfo": {
+        "type": "checkbox",
+        "default": false,
+        "label": {
+          "en": "Hide status text",
+          "de": "Statustext ausblenden",
+          "ru": "Скрыть текст состояния",
+          "pt": "Ocultar texto de estado",
+          "nl": "Statustekst verbergen",
+          "fr": "Masquer le texte d’état",
+          "it": "Nascondi il testo di stato",
+          "es": "Ocultar el texto de estado",
+          "pl": "Ukryj tekst stanu",
+          "uk": "Приховати текст стану",
+          "zh-cn": "隐藏状态文本"
+        }
+      },
       "appearance": {
         "type": "header",
         "text": {
@@ -150,6 +167,35 @@
           "pl": "Tło panelu",
           "uk": "Фон панелі",
           "zh-cn": "面板背景"
+        },
+        "help": {
+          "en": "Empty uses the base theme",
+          "de": "Leer verwendet das Grunddesign",
+          "ru": "Если пусто, используется базовая тема",
+          "pt": "Em branco, usa o tema básico",
+          "nl": "Leeg gebruikt het basisthema",
+          "fr": "Vide : utilise le thème de base",
+          "it": "Se vuoto, usa il tema di base",
+          "es": "Vacío utiliza el tema base",
+          "pl": "Puste pole używa motywu bazowego",
+          "uk": "Якщо порожньо, використовується основна тема",
+          "zh-cn": "留空时使用基础主题"
+        }
+      },
+      "cardColor": {
+        "type": "color",
+        "label": {
+          "en": "Button background",
+          "de": "Schaltflächen-Hintergrund",
+          "ru": "Фон кнопок",
+          "pt": "Fundo dos botões",
+          "nl": "Knopachtergrond",
+          "fr": "Fond des boutons",
+          "it": "Sfondo dei pulsanti",
+          "es": "Fondo de los botones",
+          "pl": "Tło przycisków",
+          "uk": "Фон кнопок",
+          "zh-cn": "按钮背景"
         },
         "help": {
           "en": "Empty uses the base theme",
