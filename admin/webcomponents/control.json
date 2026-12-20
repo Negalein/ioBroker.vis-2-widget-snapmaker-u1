@@ -57,17 +57,17 @@
         "type": "checkbox",
         "default": false,
         "label": {
-          "en": "Hide title and job details",
-          "de": "Titel und Auftragsdetails ausblenden",
-          "ru": "Скрыть заголовок и сведения о задании",
-          "pt": "Ocultar título e detalhes do trabalho",
-          "nl": "Titel en taakdetails verbergen",
-          "fr": "Masquer le titre et les détails",
-          "it": "Nascondi titolo e dettagli",
-          "es": "Ocultar título y detalles",
-          "pl": "Ukryj tytuł i szczegóły zadania",
-          "uk": "Приховати назву та відомості",
-          "zh-cn": "隐藏标题和任务详情"
+          "en": "Hide status text",
+          "de": "Statustext ausblenden",
+          "ru": "Скрыть текст состояния",
+          "pt": "Ocultar texto de estado",
+          "nl": "Statustekst verbergen",
+          "fr": "Masquer le texte d’état",
+          "it": "Nascondi il testo di stato",
+          "es": "Ocultar el texto de estado",
+          "pl": "Ukryj tekst stanu",
+          "uk": "Приховати текст стану",
+          "zh-cn": "隐藏状态文本"
         }
       },
       "appearance": {

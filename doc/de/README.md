@@ -34,6 +34,8 @@ In Aura für die Bedienung **Klick auf die Komponente → Komponente** wählen.
 
 In Aura: Unter **Klick auf die Komponente** den Wert **Komponente** wählen, damit der Vollbild-Knopf reagiert.
 
+Wähle in der Einzelkamera die zugehörige Snapmaker-U1-Instanz. Bestehende Widgets ohne Auswahl verwenden `snapmaker-u1.0`. Meldet der Adapter den Drucker als nicht erreichbar, erscheint anstelle der Kamerastreams ein Hinweis; nach Wiederverbindung werden sie neu geladen. Ein unbekannter Verbindungszustand blockiert den Stream nicht. Die Prüfung betrifft die Druckerverbindung; ein unabhängig ausgefallener Kameraserver lässt sich insbesondere bei fremden iframe-Seiten nicht zuverlässig erkennen.
+
 ## Kompakte Statuskachel
 
 **Snapmaker U1 Kompaktstatus** zeigt Druckstatus, Dateiname, Fortschritt und Restzeit auf kleiner Fläche. Die Kachel aktualisiert sich automatisch und bleibt schreibgeschützt. Bei fehlender Verbindung werden keine alten Druckwerte angezeigt. Die Kachel kann unabhängig von Druckvorschau und Kameras platziert werden.
@@ -68,7 +70,7 @@ Jedes Widget besitzt eigene Einstellungen: automatisches, helles oder dunkles Gr
 
 Das bisherige Testpaket hieß `iobroker.vis-2-snapmaker-u1`; dieses Paket heißt `iobroker.vis-2-widget-snapmaker-u1`. Vor der Migration alle betroffenen VIS-Projekte exportieren. Das neue Paket installieren, anschließend den alten Testadapter entfernen und den VIS-Editor neu laden. Beide Pakete registrieren dieselben Komponenten-Tags, sodass VIS bei gleichzeitiger Installation möglicherweise nur die alten Widgets lädt. Nach dem Entfernen bestehende Ansichten, Einstellungen und Live-Daten prüfen. Die Komponenten-Tags bleiben gleich; die Projektsicherungen bis zum Abschluss der Prüfung aufbewahren.
 
-Die Spulengröße kann zwischen 40 und 240 Pixeln eingestellt werden. In der Drucksteuerung lassen sich Titel und Auftragsdetails ausblenden; Bestätigungen und wichtige Statusmeldungen bleiben sichtbar.
+Die Spulengröße kann zwischen 40 und 240 Pixeln eingestellt werden. In der Drucksteuerung lässt sich der normale Statustext ausblenden; Titel, Bestätigungen, Fehlermeldungen und der Sicherheitshinweis im Editor bleiben sichtbar.
 
 ## Druckraumbeleuchtung
 

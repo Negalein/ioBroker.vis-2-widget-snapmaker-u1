@@ -36,6 +36,23 @@
   "settings": {
     "type": "panel",
     "items": {
+      "instance": {
+        "type": "instance",
+        "adapter": "snapmaker-u1",
+        "label": {
+          "en": "Snapmaker U1 instance",
+          "de": "Snapmaker-U1-Instanz",
+          "ru": "Экземпляр Snapmaker U1",
+          "pt": "Instância do Snapmaker U1",
+          "nl": "Snapmaker U1-instantie",
+          "fr": "Instance Snapmaker U1",
+          "it": "Istanza Snapmaker U1",
+          "es": "Instancia Snapmaker U1",
+          "pl": "Instancja Snapmakera U1",
+          "uk": "Примірник Snapmaker U1",
+          "zh-cn": "Snapmaker U1 实例"
+        }
+      },
       "cameraStateId": {
         "type": "objectId",
         "label": {
