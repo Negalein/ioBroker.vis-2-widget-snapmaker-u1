@@ -53,6 +53,23 @@
           "zh-cn": "Snapmaker U1 实例"
         }
       },
+      "hideTitle": {
+        "type": "checkbox",
+        "default": false,
+        "label": {
+          "en": "Hide title",
+          "de": "Überschrift ausblenden",
+          "ru": "Скрыть заголовок",
+          "pt": "Ocultar título",
+          "nl": "Titel verbergen",
+          "fr": "Masquer le titre",
+          "it": "Nascondi titolo",
+          "es": "Ocultar título",
+          "pl": "Ukryj tytuł",
+          "uk": "Приховати заголовок",
+          "zh-cn": "隐藏标题"
+        }
+      },
       "hideInfo": {
         "type": "checkbox",
         "default": false,
