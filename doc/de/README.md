@@ -72,7 +72,7 @@ Jedes Widget besitzt eigene Einstellungen: automatisches, helles oder dunkles Gr
 
 Das bisherige Testpaket hieß `iobroker.vis-2-snapmaker-u1`; dieses Paket heißt `iobroker.vis-2-widget-snapmaker-u1`. Vor der Migration alle betroffenen VIS-Projekte exportieren. Das neue Paket installieren, anschließend den alten Testadapter entfernen und den VIS-Editor neu laden. Beide Pakete registrieren dieselben Komponenten-Tags, sodass VIS bei gleichzeitiger Installation möglicherweise nur die alten Widgets lädt. Nach dem Entfernen bestehende Ansichten, Einstellungen und Live-Daten prüfen. Die Komponenten-Tags bleiben gleich; die Projektsicherungen bis zum Abschluss der Prüfung aufbewahren.
 
-Die Spulengröße kann zwischen 40 und 240 Pixeln eingestellt werden. In der Drucksteuerung lassen sich Überschrift und normaler Statustext unabhängig voneinander ausblenden. Bestätigungen, Fehlermeldungen und der Sicherheitshinweis im Editor bleiben sichtbar. Die Druckerübersicht zeigt bei fehlender oder unbekannter Verbindung keine alten Live-Werte.
+Die Spulengröße kann zwischen 40 und 240 Pixeln eingestellt werden. In der Drucksteuerung lassen sich Überschrift und normaler Statustext unabhängig voneinander ausblenden. Bestätigungen und Fehlermeldungen bleiben sichtbar. Der Editor zeigt die Runtime-Darstellung mit deaktivierten Bedienelementen. Die Druckerübersicht zeigt bei fehlender oder unbekannter Verbindung keine alten Live-Werte.
 
 ## Druckraumbeleuchtung
 
