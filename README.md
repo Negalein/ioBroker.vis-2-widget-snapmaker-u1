@@ -2,7 +2,7 @@
 
 [Deutsch](doc/de/README.md)
 
-Beta 0.0.20 for VIS 2. Printer overview, cameras and Spoolman are included.
+Beta 0.0.21 for VIS 2. Printer overview, cameras and Spoolman are included.
 
 [Snapmaker U1 product information](https://www.snapmaker.com/en/snapmaker-u1)
 
@@ -87,6 +87,10 @@ For releases, add English changes under `WORK IN PROGRESS`, update the German RE
 ## Changelog
 
 ### **WORK IN PROGRESS**
+
+### 0.0.21 (2026-12-22)
+
+- Match the control widget's editor preview to the runtime layout and center the buttons.
 
 ### 0.0.20 (2026-12-21)
 
