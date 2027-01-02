@@ -168,4 +168,4 @@ For releases, add English changes under `WORK IN PROGRESS`, update the German RE
 
 ## License
 
-Copyright (c) 2026 Negalein <negalein@gmail.com>. MIT; see [LICENSE](LICENSE).
+Copyright (c) 2026-2027 Negalein <negalein@gmail.com>. MIT; see [LICENSE](LICENSE).
